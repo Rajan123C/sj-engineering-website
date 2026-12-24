@@ -1,0 +1,1245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SJ Engineering | Precision Process Equipment for Regulated Industries</title>
+  <meta name="description" content="SJ Engineering manufactures cGMP & ASME (BPE) aligned pharmaceutical, cosmetics, food & beverage, and dairy process equipment: MCDP (WFI), Pure Steam Generator (PSG), Liquid Oral Plants, Sterile Vessels, CIP/SIP Systems, POU WFI Coolers, and AMC Support." />
+  <meta name="theme-color" content="#0F2C59" />
+
+  <!-- Google Fonts: Plus Jakarta Sans (Display), Inter (Body), JetBrains Mono (Specs) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              DEFAULT: '#0F2C59',
+              deep: '#091C3A',
+              mid: '#163A70'
+            },
+            cyan: {
+              accent: '#00A8CC',
+              dark: '#0089A7',
+              soft: '#E6F7FB'
+            },
+            slatebody: '#4A5568',
+            coolgrey: '#F4F6F9'
+          },
+          fontFamily: {
+            display: ['"Plus Jakarta Sans"', 'Inter', 'sans-serif'],
+            sans: ['Inter', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace']
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="./css/styles.css" />
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
+</head>
+<body class="bg-white text-[#4A5568] antialiased selection:bg-[#00A8CC]/20 selection:text-[#0F2C59]">
+
+  <!-- =====================================================================
+       STICKY HEADER / NAVBAR
+  ====================================================================== -->
+  <header id="site-header" class="sticky top-0 z-40 w-full bg-white/95 backdrop-blur-md border-b border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20 gap-4">
+
+        <!-- Brand Logo & Wordmark (Octagonal SJ emblem inspired by PDF cover) -->
+        <a href="#home" class="flex items-center gap-3 shrink-0 group focus:outline-none" aria-label="SJ Engineering Home">
+          <svg viewBox="0 0 100 100" class="w-11 h-11 shrink-0 transition-transform duration-300 group-hover:scale-105" aria-hidden="true">
+            <!-- Octagon outer border -->
+            <polygon points="32,5 68,5 95,32 95,68 68,95 32,95 5,68 5,32" fill="#FFFFFF" stroke="#0F2C59" stroke-width="5.5" stroke-linejoin="miter" />
+            <!-- Angular S monogram -->
+            <path d="M47 21 L34 21 L22 33 L22 49 L47 49 L47 72 L34 79 L21 66" fill="none" stroke="#00A8CC" stroke-width="4.5" stroke-linecap="square" stroke-linejoin="miter" />
+            <!-- Angular J monogram -->
+            <path d="M55 52 L55 79 L70 79 L80 68 L80 39" fill="none" stroke="#00A8CC" stroke-width="4.5" stroke-linecap="square" stroke-linejoin="miter" />
+            <!-- Precision sunburst spark above J -->
+            <g transform="translate(80, 29)" stroke="#0F2C59" stroke-width="1.6">
+              <circle cx="0" cy="0" r="2.8" fill="#00A8CC" stroke="#0F2C59" stroke-width="1.2" />
+              <line x1="0" y1="-6.5" x2="0" y2="-4.2" />
+              <line x1="0" y1="4.2" x2="0" y2="6.5" />
+              <line x1="-6.5" y1="0" x2="-4.2" y2="0" />
+              <line x1="4.2" y1="0" x2="6.5" y2="0" />
+              <line x1="-4.6" y1="-4.6" x2="-3" y2="-3" />
+              <line x1="3" y1="3" x2="4.6" y2="4.6" />
+              <line x1="-4.6" y1="4.6" x2="-3" y2="3" />
+              <line x1="3" y1="-3" x2="4.6" y2="-4.6" />
+            </g>
+          </svg>
+          <div class="leading-none">
+            <span class="block font-display text-lg font-extrabold tracking-tight text-[#0F2C59] whitespace-nowrap">SJ ENGINEERING</span>
+            <span class="hidden xl:block text-[10px] font-semibold tracking-[0.14em] text-[#0089A7] uppercase mt-1 whitespace-nowrap">Precision. Performance. Perfection.</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden lg:flex items-center gap-5 xl:gap-7" aria-label="Primary Navigation">
+          <a href="#home" data-section="home" class="nav-link active text-sm font-semibold text-[#0F2C59] hover:text-[#00A8CC] whitespace-nowrap">Home</a>
+          <a href="#about" data-section="about" class="nav-link text-sm font-semibold text-[#4A5568] hover:text-[#0F2C59] whitespace-nowrap">About Us</a>
+          <a href="#products" data-section="products" class="nav-link text-sm font-semibold text-[#4A5568] hover:text-[#0F2C59] whitespace-nowrap">Products</a>
+          <a href="#standards" data-section="standards" class="nav-link text-sm font-semibold text-[#4A5568] hover:text-[#0F2C59] whitespace-nowrap">Standards &amp; Quality</a>
+          <a href="#amc" data-section="amc" class="nav-link text-sm font-semibold text-[#4A5568] hover:text-[#0F2C59] whitespace-nowrap">AMC Support</a>
+          <a href="#contact" data-section="contact" class="nav-link text-sm font-semibold text-[#4A5568] hover:text-[#0F2C59] whitespace-nowrap">Contact</a>
+        </nav>
+
+        <!-- Primary CTA + Mobile Toggle -->
+        <div class="flex items-center gap-3 shrink-0">
+          <button
+            type="button"
+            data-open-quote
+            class="hidden sm:inline-flex items-center gap-2 px-4 xl:px-5 py-2.5 rounded-lg bg-[#00A8CC] hover:bg-[#0089A7] text-white text-sm font-semibold whitespace-nowrap shrink-0 shadow-[0_8px_20px_-8px_rgba(0,168,204,0.65)] transition-all hover:-translate-y-0.5"
+          >
+            Get a Quote
+            <i data-lucide="arrow-up-right" class="w-4 h-4 shrink-0"></i>
+          </button>
+
+          <button
+            type="button"
+            id="mobile-menu-toggle"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+            aria-label="Toggle navigation menu"
+            class="lg:hidden p-2.5 rounded-lg border border-slate-200 text-[#0F2C59] hover:bg-[#F4F6F9] transition-colors"
+          >
+            <i id="menu-icon-open" data-lucide="menu" class="w-5 h-5"></i>
+            <i id="menu-icon-close" data-lucide="x" class="w-5 h-5 hidden"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden lg:hidden border-t border-slate-200 bg-white shadow-lg">
+      <nav class="max-w-7xl mx-auto px-4 py-4 flex flex-col gap-1" aria-label="Mobile Navigation">
+        <a href="#home" class="px-3 py-2.5 rounded-lg text-sm font-semibold text-[#0F2C59] hover:bg-[#F4F6F9]">Home</a>
+        <a href="#about" class="px-3 py-2.5 rounded-lg text-sm font-semibold text-[#0F2C59] hover:bg-[#F4F6F9]">About Us</a>
+        <a href="#products" class="px-3 py-2.5 rounded-lg text-sm font-semibold text-[#0F2C59] hover:bg-[#F4F6F9]">Products</a>
+        <a href="#standards" class="px-3 py-2.5 rounded-lg text-sm font-semibold text-[#0F2C59] hover:bg-[#F4F6F9]">Standards &amp; Quality</a>
+        <a href="#amc" class="px-3 py-2.5 rounded-lg text-sm font-semibold text-[#0F2C59] hover:bg-[#F4F6F9]">AMC Support</a>
+        <a href="#contact" class="px-3 py-2.5 rounded-lg text-sm font-semibold text-[#0F2C59] hover:bg-[#F4F6F9]">Contact</a>
+        <div class="pt-3 mt-2 border-t border-slate-100">
+          <button
+            type="button"
+            data-open-quote
+            class="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-lg bg-[#00A8CC] hover:bg-[#0089A7] text-white text-sm font-semibold"
+          >
+            Get a Quote
+            <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- =====================================================================
+         HERO SECTION (Full-Bleed Factory Photo + Navy Gradient Overlay)
+    ====================================================================== -->
+    <section id="home" class="relative hero-factory-bg text-white overflow-hidden">
+      <div class="hero-factory-overlay absolute inset-0 backdrop-blur-[2px] pointer-events-none" aria-hidden="true"></div>
+      <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-24 sm:pt-20 sm:pb-28 lg:pt-24 lg:pb-32 min-h-[540px] lg:min-h-[600px] flex items-end">
+        <div class="grid lg:grid-cols-12 gap-8 lg:gap-10 items-end w-full">
+
+          <!-- Hero Left Copy -->
+          <div class="lg:col-span-7 space-y-6">
+            <div class="inline-flex flex-wrap items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#091C3A]/60 border border-white/25 backdrop-blur-sm shadow-sm">
+              <span class="relative flex h-2 w-2 text-[#00A8CC] status-dot">
+                <span class="relative inline-flex rounded-full h-2 w-2 bg-[#00A8CC]"></span>
+              </span>
+              <span class="font-mono-tech text-[11px] font-semibold tracking-wider text-sky-100 uppercase">
+                Manufacturing &bull; Fabrication &bull; Design &bull; Solutions
+              </span>
+            </div>
+
+            <h1 class="hero-text-shadow font-display text-3xl sm:text-5xl lg:text-[3.25rem] font-extrabold tracking-tight leading-[1.09] text-white">
+              Smart &amp; Sustainable Engineering Solutions for <span class="text-[#38D0EE]">Regulated Industries</span>
+            </h1>
+
+            <p class="hero-text-shadow text-base sm:text-lg text-slate-100 leading-relaxed max-w-2xl">
+              Precision-engineered <strong class="text-white font-semibold">Storage Tanks</strong>, <strong class="text-white font-semibold">Process Vessels</strong>, <strong class="text-white font-semibold">WFI Generation (MCDP)</strong>, <strong class="text-white font-semibold">Pure Steam Generators (PSG)</strong>, <strong class="text-white font-semibold">POU Units</strong>, and lifecycle <strong class="text-white font-semibold">Annual Maintenance Contracts (AMC)</strong> for pharmaceutical, cosmetics, food &amp; beverage, and dairy facilities.
+            </p>
+
+            <!-- Hero CTAs -->
+            <div class="flex flex-wrap items-center gap-4 pt-2">
+              <a
+                href="#products"
+                class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-[#00A8CC] hover:bg-[#0094B5] text-white text-sm sm:text-base font-semibold shadow-[0_14px_30px_-10px_rgba(0,168,204,0.75)] transition-all hover:-translate-y-0.5"
+              >
+                Explore Products
+                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              </a>
+              <a
+                href="#contact"
+                class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-[#091C3A]/55 hover:bg-[#091C3A]/75 border border-white/35 text-white text-sm sm:text-base font-semibold backdrop-blur-sm transition-all hover:-translate-y-0.5"
+              >
+                Request a Consultation
+                <i data-lucide="calendar-check-2" class="w-4 h-4 text-[#38D0EE]"></i>
+              </a>
+            </div>
+
+            <!-- Subtle Industries Strip -->
+            <div class="hero-text-shadow pt-3 flex flex-wrap items-center gap-x-5 gap-y-2 text-xs font-medium text-slate-100">
+              <span class="uppercase tracking-wider text-sky-200 font-mono-tech text-[11px]">Serving:</span>
+              <span class="inline-flex items-center gap-1.5"><i data-lucide="pill" class="w-3.5 h-3.5 text-[#38D0EE]"></i>Pharmaceutical</span>
+              <span class="inline-flex items-center gap-1.5"><i data-lucide="sparkles" class="w-3.5 h-3.5 text-[#38D0EE]"></i>Cosmetics</span>
+              <span class="inline-flex items-center gap-1.5"><i data-lucide="utensils" class="w-3.5 h-3.5 text-[#38D0EE]"></i>Food &amp; Beverage</span>
+              <span class="inline-flex items-center gap-1.5"><i data-lucide="milk" class="w-3.5 h-3.5 text-[#38D0EE]"></i>Dairy</span>
+            </div>
+          </div>
+
+          <!-- Hero Right Minimal Frosted Spec Strip (Keeps Factory & Branding Visible) -->
+          <div class="lg:col-span-5 flex lg:justify-end">
+            <div class="w-full max-w-md rounded-2xl bg-[#091C3A]/62 border border-white/25 backdrop-blur-md p-3.5 shadow-2xl">
+              <div class="flex items-center justify-between gap-3 px-1 pb-2.5 mb-2.5 border-b border-white/15">
+                <div class="min-w-0">
+                  <p class="font-mono-tech text-[10px] uppercase tracking-widest text-[#38D0EE] font-semibold">Vasai East, Maharashtra</p>
+                  <p class="font-display text-sm font-bold text-white truncate">SJ Engineering Manufacturing Facility</p>
+                </div>
+                <span class="inline-flex items-center px-2.5 py-1 rounded-md bg-white/15 border border-white/25 text-white font-mono-tech text-[11px] font-semibold shrink-0 whitespace-nowrap">
+                  4,200 sq. ft.
+                </span>
+              </div>
+              <div class="grid grid-cols-3 gap-2">
+                <div class="rounded-lg bg-[#091C3A]/70 border border-white/15 px-2 py-2 text-center">
+                  <p class="font-mono-tech text-[10px] text-slate-300 uppercase whitespace-nowrap">MCDP WFI</p>
+                  <p class="font-display text-[11px] sm:text-xs font-bold text-white mt-0.5 whitespace-nowrap">50–6,000 LPH</p>
+                </div>
+                <div class="rounded-lg bg-[#091C3A]/70 border border-white/15 px-2 py-2 text-center">
+                  <p class="font-mono-tech text-[10px] text-slate-300 uppercase whitespace-nowrap">Pure Steam</p>
+                  <p class="font-display text-[11px] sm:text-xs font-bold text-white mt-0.5 whitespace-nowrap">50–3,000 kg/hr</p>
+                </div>
+                <div class="rounded-lg bg-[#091C3A]/70 border border-white/15 px-2 py-2 text-center">
+                  <p class="font-mono-tech text-[10px] text-slate-300 uppercase whitespace-nowrap">Liquid Oral</p>
+                  <p class="font-display text-[11px] sm:text-xs font-bold text-white mt-0.5 whitespace-nowrap">100–20,000 L</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         KEY TRUST BADGES / STATS STRIP (Below Hero)
+    ====================================================================== -->
+    <section aria-label="Key Credentials" class="relative z-10 -mt-12 lg:-mt-14 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bg-white rounded-2xl border border-slate-200 shadow-[0_18px_45px_-22px_rgba(15,44,89,0.28)] overflow-hidden">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 divide-y sm:divide-y-0 sm:divide-x divide-slate-200/80">
+
+          <div class="flex items-start gap-4 p-5 sm:p-6">
+            <div class="w-11 h-11 rounded-xl bg-[#E6F7FB] text-[#00A8CC] flex items-center justify-center shrink-0">
+              <i data-lucide="factory" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <p class="font-display text-lg font-extrabold text-[#0F2C59] leading-tight">4,200 Sq. Ft. Facility</p>
+              <p class="text-xs text-[#4A5568] mt-1">Vasai factory &amp; Mumbai office</p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-4 p-5 sm:p-6">
+            <div class="w-11 h-11 rounded-xl bg-[#E6F7FB] text-[#00A8CC] flex items-center justify-center shrink-0">
+              <i data-lucide="shield-check" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <p class="font-display text-lg font-extrabold text-[#0F2C59] leading-tight">cGMP &amp; ASME (BPE)</p>
+              <p class="text-xs text-[#4A5568] mt-1">Aligned design &amp; fabrication</p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-4 p-5 sm:p-6">
+            <div class="w-11 h-11 rounded-xl bg-[#E6F7FB] text-[#00A8CC] flex items-center justify-center shrink-0">
+              <i data-lucide="cpu" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <p class="font-display text-lg font-extrabold text-[#0F2C59] leading-tight">21 CFR Part 11</p>
+              <p class="text-xs text-[#4A5568] mt-1">PLC automation &amp; online printing</p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-4 p-5 sm:p-6">
+            <div class="w-11 h-11 rounded-xl bg-[#E6F7FB] text-[#00A8CC] flex items-center justify-center shrink-0">
+              <i data-lucide="file-check-2" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <p class="font-display text-lg font-extrabold text-[#0F2C59] leading-tight">DQ, IQ, OQ &amp; FAT</p>
+              <p class="text-xs text-[#4A5568] mt-1">Qualification documentation</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         ABOUT US SECTION (01 / COMPANY)
+    ====================================================================== -->
+    <section id="about" class="py-20 lg:py-28 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <div class="grid lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+
+          <!-- Left Visual Column -->
+          <div class="lg:col-span-5 reveal">
+            <div class="tech-frame">
+              <div class="rounded-2xl overflow-hidden border border-slate-200 bg-[#F4F6F9] shadow-[0_20px_45px_-22px_rgba(15,44,89,0.22)]">
+                <img
+                  src="./assets/facility-vasai.jpg"
+                  alt="Horizontal stainless steel process vessels inside SJ Engineering Vasai East plant"
+                  class="w-full aspect-[4/3] object-cover"
+                  loading="lazy"
+                />
+                <div class="p-5 bg-[#0F2C59] text-white flex items-center justify-between gap-4">
+                  <div>
+                    <p class="font-mono-tech text-[10px] uppercase tracking-widest text-[#38D0EE]">Infrastructure &amp; Team</p>
+                    <p class="text-sm font-semibold mt-0.5">Skilled Engineers &amp; Draughtsmen</p>
+                  </div>
+                  <div class="text-right shrink-0">
+                    <p class="font-display text-lg font-extrabold leading-none">4,200</p>
+                    <p class="font-mono-tech text-[10px] text-slate-300 mt-1">SQ. FT. PLANT</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Industries Served Grid -->
+            <div class="mt-6 grid grid-cols-2 gap-3">
+              <div class="flex items-center gap-3 p-3.5 rounded-xl bg-[#F4F6F9] border border-slate-200/80">
+                <div class="w-9 h-9 rounded-lg bg-white border border-slate-200 flex items-center justify-center text-[#0F2C59] shrink-0">
+                  <i data-lucide="pill" class="w-4 h-4 text-[#00A8CC]"></i>
+                </div>
+                <span class="text-sm font-semibold text-[#0F2C59]">Pharmaceutical</span>
+              </div>
+              <div class="flex items-center gap-3 p-3.5 rounded-xl bg-[#F4F6F9] border border-slate-200/80">
+                <div class="w-9 h-9 rounded-lg bg-white border border-slate-200 flex items-center justify-center text-[#0F2C59] shrink-0">
+                  <i data-lucide="sparkles" class="w-4 h-4 text-[#00A8CC]"></i>
+                </div>
+                <span class="text-sm font-semibold text-[#0F2C59]">Cosmetics</span>
+              </div>
+              <div class="flex items-center gap-3 p-3.5 rounded-xl bg-[#F4F6F9] border border-slate-200/80">
+                <div class="w-9 h-9 rounded-lg bg-white border border-slate-200 flex items-center justify-center text-[#0F2C59] shrink-0">
+                  <i data-lucide="utensils" class="w-4 h-4 text-[#00A8CC]"></i>
+                </div>
+                <span class="text-sm font-semibold text-[#0F2C59]">Food &amp; Beverage</span>
+              </div>
+              <div class="flex items-center gap-3 p-3.5 rounded-xl bg-[#F4F6F9] border border-slate-200/80">
+                <div class="w-9 h-9 rounded-lg bg-white border border-slate-200 flex items-center justify-center text-[#0F2C59] shrink-0">
+                  <i data-lucide="milk" class="w-4 h-4 text-[#00A8CC]"></i>
+                </div>
+                <span class="text-sm font-semibold text-[#0F2C59]">Dairy</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Content Column -->
+          <div class="lg:col-span-7 space-y-6 reveal reveal-delay-1">
+            <div>
+              <p class="font-mono-tech text-xs font-bold tracking-[0.16em] text-[#00A8CC] uppercase mb-2.5">
+                01 / COMPANY
+              </p>
+              <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-[#0F2C59] tracking-tight leading-tight">
+                About SJ Engineering
+              </h2>
+              <p class="text-base sm:text-lg text-[#0089A7] font-medium mt-2">
+                Engineering and manufacturing solutions for regulated process industries.
+              </p>
+            </div>
+
+            <div class="space-y-4 text-[15px] text-[#4A5568] leading-relaxed">
+              <p>
+                <strong class="text-[#0F2C59]">SJ ENGINEERING</strong> is an innovation- and quality-driven company focused on customer satisfaction through practical engineering, design optimisation, infrastructure and skilled manpower.
+              </p>
+              <p>
+                We serve the <strong class="text-[#0F2C59]">pharmaceutical, cosmetics, food &amp; beverage, and dairy</strong> industries. Our Mumbai office and <strong class="text-[#0F2C59]">4,200 sq. ft. factory in Vasai</strong> support end-to-end design, fabrication and engineering activities delivered by a dedicated team of engineers and draughtsmen.
+              </p>
+            </div>
+
+            <!-- 2-Column Mission & Vision Cards (exact essence from PDF) -->
+            <div class="grid sm:grid-cols-2 gap-4 pt-2">
+              <div class="rounded-2xl bg-[#F4F6F9] border border-slate-200/90 p-6 hover:border-[#00A8CC]/50 transition-colors">
+                <div class="w-10 h-10 rounded-xl bg-[#0F2C59] text-[#38D0EE] flex items-center justify-center mb-4">
+                  <i data-lucide="compass" class="w-5 h-5"></i>
+                </div>
+                <h3 class="font-display text-base font-bold text-[#0F2C59] uppercase tracking-wider mb-2">Our Mission</h3>
+                <p class="text-sm text-[#4A5568] leading-relaxed">
+                  Explore new opportunities, standardise and optimise design and engineering processes, uphold quality and safety standards, and develop solutions for evolving application challenges.
+                </p>
+              </div>
+
+              <div class="rounded-2xl bg-[#F4F6F9] border border-slate-200/90 p-6 hover:border-[#00A8CC]/50 transition-colors">
+                <div class="w-10 h-10 rounded-xl bg-[#00A8CC] text-white flex items-center justify-center mb-4">
+                  <i data-lucide="eye" class="w-5 h-5"></i>
+                </div>
+                <h3 class="font-display text-base font-bold text-[#0F2C59] uppercase tracking-wider mb-2">Our Vision</h3>
+                <p class="text-sm text-[#4A5568] leading-relaxed">
+                  Evolve as a global manufacturer through innovation, a skilled workforce, quality management and a professional approach.
+                </p>
+              </div>
+            </div>
+
+            <!-- Quality & Documentation Adherence Callout -->
+            <div class="rounded-xl border border-[#B3E8F3] bg-[#E6F7FB]/70 p-4 sm:p-5 flex items-start gap-3.5">
+              <i data-lucide="clipboard-check" class="w-5 h-5 text-[#0F2C59] shrink-0 mt-0.5"></i>
+              <div class="text-sm text-[#0F2C59] leading-relaxed">
+                <strong class="font-semibold">Quality &amp; Design Standards:</strong> Engineering practices adhere to <span class="font-medium">cGMP</span> guidelines and reference <span class="font-medium">ASME (BPE), ASME Section VIII Division 1, FDA, EP, BP, IP, and USP</span> design standards, supported by QAP and internal test reports prior to dispatch along with DQ, IQ, OQ, and FAT documentation for applicable systems.
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         PRODUCTS & SOLUTIONS SHOWCASE
+    ====================================================================== -->
+    <section id="products" class="py-20 lg:py-28 bg-[#F4F6F9] border-y border-slate-200/80 blueprint-grid-light">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <!-- Section Header -->
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12 reveal">
+          <div class="max-w-2xl">
+            <p class="font-mono-tech text-xs font-bold tracking-[0.16em] text-[#00A8CC] uppercase mb-2.5">
+              02 – 06 / EQUIPMENT CATALOGUE
+            </p>
+            <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-[#0F2C59] tracking-tight leading-tight">
+              Process Equipment &amp; Utility Systems
+            </h2>
+            <p class="text-base text-[#4A5568] mt-3 leading-relaxed">
+              Explore our core range of cGMP-aligned pharmaceutical and hygienic process systems. Click any unit to inspect full technical specifications, process stages, and qualification documentation.
+            </p>
+          </div>
+
+          <!-- Category Filter Pills -->
+          <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1" role="group" aria-label="Filter products by category">
+            <button
+              type="button"
+              data-filter="all"
+              aria-pressed="true"
+              class="filter-btn active shrink-0 px-4 py-2 rounded-full border border-slate-200 bg-white text-sm font-semibold text-[#0F2C59] hover:border-[#0F2C59]"
+            >
+              All Systems (6)
+            </button>
+            <button
+              type="button"
+              data-filter="water-steam"
+              aria-pressed="false"
+              class="filter-btn shrink-0 px-4 py-2 rounded-full border border-slate-200 bg-white text-sm font-semibold text-[#4A5568] hover:border-[#0F2C59] hover:text-[#0F2C59]"
+            >
+              Water &amp; Pure Steam
+            </button>
+            <button
+              type="button"
+              data-filter="formulation-sterile"
+              aria-pressed="false"
+              class="filter-btn shrink-0 px-4 py-2 rounded-full border border-slate-200 bg-white text-sm font-semibold text-[#4A5568] hover:border-[#0F2C59] hover:text-[#0F2C59]"
+            >
+              Formulation &amp; Sterile
+            </button>
+            <button
+              type="button"
+              data-filter="cip-distribution"
+              aria-pressed="false"
+              class="filter-btn shrink-0 px-4 py-2 rounded-full border border-slate-200 bg-white text-sm font-semibold text-[#4A5568] hover:border-[#0F2C59] hover:text-[#0F2C59]"
+            >
+              CIP/SIP &amp; Distribution
+            </button>
+          </div>
+        </div>
+
+        <!-- Dynamic Interactive Product Grid (populated by js/products.js & js/app.js) -->
+        <div id="products-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7"></div>
+
+        <!-- Technical Disclaimer Note -->
+        <div class="mt-10 rounded-xl bg-white border border-slate-200/90 px-5 py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <p class="text-xs sm:text-sm text-[#4A5568] flex items-start sm:items-center gap-2.5">
+            <i data-lucide="info" class="w-4 h-4 text-[#00A8CC] shrink-0 mt-0.5 sm:mt-0"></i>
+            <span>Product configurations, capacities, automation features and documentation are subject to project specifications and confirmation during technical discussions.</span>
+          </p>
+          <a href="#contact" class="inline-flex items-center gap-1.5 text-sm font-semibold text-[#0F2C59] hover:text-[#00A8CC] shrink-0 transition-colors">
+            Request Custom Sizing
+            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         STANDARDS, QUALITY & DOCUMENTATION SECTION
+    ====================================================================== -->
+    <section id="standards" class="py-20 lg:py-28 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <!-- Header -->
+        <div class="max-w-3xl mx-auto text-center mb-14 reveal">
+          <p class="font-mono-tech text-xs font-bold tracking-[0.16em] text-[#00A8CC] uppercase mb-2.5">
+            COMPLIANCE &amp; ENGINEERING CODES
+          </p>
+          <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-[#0F2C59] tracking-tight">
+            Standards, Quality &amp; Documentation
+          </h2>
+          <p class="text-base text-[#4A5568] mt-3 leading-relaxed">
+            Every system is engineered around globally referenced pharmaceutical, sanitary piping, automation, and mechanical design codes to support regulated operations.
+          </p>
+        </div>
+
+        <!-- 4-Pillar Compliance Standards Grid -->
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-14">
+
+          <!-- Pillar 1: GMP / Regulatory -->
+          <div class="reveal reveal-delay-1 rounded-2xl border border-slate-200 bg-white p-6 hover:border-[#00A8CC]/50 hover:shadow-[0_18px_36px_-22px_rgba(15,44,89,0.22)] transition-all">
+            <div class="w-11 h-11 rounded-xl bg-[#0F2C59] text-[#38D0EE] flex items-center justify-center mb-5">
+              <i data-lucide="shield-check" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-display text-base font-bold text-[#0F2C59] mb-1">GMP &amp; Regulatory</h3>
+            <p class="text-xs text-slate-500 mb-4">Global &amp; pharmacopoeial references</p>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="px-2.5 py-1 rounded-md bg-[#F4F6F9] border border-slate-200/90 font-mono-tech text-[11px] font-medium text-[#0F2C59]">USFDA</span>
+              <span class="px-2.5 py-1 rounded-md bg-[#F4F6F9] border border-slate-200/90 font-mono-tech text-[11px] font-medium text-[#0F2C59]">EU</span>
+              <span class="px-2.5 py-1 rounded-md bg-[#F4F6F9] border border-slate-200/90 font-mono-tech text-[11px] font-medium text-[#0F2C59]">BP</span>
+              <span class="px-2.5 py-1 rounded-md bg-[#F4F6F9] border border-slate-200/90 font-mono-tech text-[11px] font-medium text-[#0F2C59]">WHO</span>
+              <span class="px-2.5 py-1 rounded-md bg-[#F4F6F9] border border-slate-200/90 font-mono-tech text-[11px] font-medium text-[#0F2C59]">cGMP</span>
+              <span class="px-2.5 py-1 rounded-md bg-[#F4F6F9] border border-slate-200/90 font-mono-tech text-[11px] font-medium text-[#0F2C59]">FDA</span>
+              <span class="px-2.5 py-1 rounded-md bg-[#F4F6F9] border border-slate-200/90 font-mono-tech text-[11px] font-medium text-[#0F2C59]">ASME (BPE)</span>
+              <span class="px-2.5 py-1 rounded-md bg-[#F4F6F9] border border-slate-200/90 font-mono-tech text-[11px] font-medium text-[#0F2C59]">3-A</span>
+              <span class="px-2.5 py-1 rounded-md bg-[#F4F6F9] border border-slate-200/90 font-mono-tech text-[11px] font-medium text-[#0F2C59]">ISPE Baselines</span>
+              <span class="px-2.5 py-1 rounded-md bg-[#F4F6F9] border border-slate-200/90 font-mono-tech text-[11px] font-medium text-[#0F2C59]">ISO 14159</span>
+              <span class="px-2.5 py-1 rounded-md bg-[#E6F7FB] border border-[#B3E8F3] font-mono-tech text-[11px] font-medium text-[#0F2C59]">EP / IP / USP</span>
+            </div>
+          </div>
+
+          <!-- Pillar 2: Process & Utility Piping -->
+          <div class="reveal reveal-delay-2 rounded-2xl border border-slate-200 bg-white p-6 hover:border-[#00A8CC]/50 hover:shadow-[0_18px_36px_-22px_rgba(15,44,89,0.22)] transition-all">
+            <div class="w-11 h-11 rounded-xl bg-[#0F2C59] text-[#38D0EE] flex items-center justify-center mb-5">
+              <i data-lucide="git-branch" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-display text-base font-bold text-[#0F2C59] mb-1">Process &amp; Utility Piping</h3>
+            <p class="text-xs text-slate-500 mb-4">Hygienic tubing &amp; utility circuits</p>
+            <div class="space-y-2.5">
+              <div class="p-3 rounded-lg bg-[#F4F6F9] border border-slate-200/80">
+                <span class="block text-[10px] uppercase tracking-wider font-semibold text-[#0089A7]">Process Piping</span>
+                <span class="font-mono-tech text-xs font-semibold text-[#0F2C59]">ASME BPE / SA 270</span>
+              </div>
+              <div class="p-3 rounded-lg bg-[#F4F6F9] border border-slate-200/80">
+                <span class="block text-[10px] uppercase tracking-wider font-semibold text-[#0089A7]">Utility Piping</span>
+                <span class="font-mono-tech text-xs font-semibold text-[#0F2C59]">ANSI B31.3</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Pillar 3: Automation & Qualification -->
+          <div class="reveal reveal-delay-3 rounded-2xl border border-slate-200 bg-white p-6 hover:border-[#00A8CC]/50 hover:shadow-[0_18px_36px_-22px_rgba(15,44,89,0.22)] transition-all">
+            <div class="w-11 h-11 rounded-xl bg-[#0F2C59] text-[#38D0EE] flex items-center justify-center mb-5">
+              <i data-lucide="cpu" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-display text-base font-bold text-[#0F2C59] mb-1">Automation &amp; Qualification</h3>
+            <p class="text-xs text-slate-500 mb-4">Electronic records &amp; validation</p>
+            <div class="space-y-2.5">
+              <div class="p-3 rounded-lg bg-[#F4F6F9] border border-slate-200/80">
+                <span class="block text-[10px] uppercase tracking-wider font-semibold text-[#0089A7]">Automation</span>
+                <span class="font-mono-tech text-xs font-semibold text-[#0F2C59]">21 CFR Part 11</span>
+              </div>
+              <div class="p-3 rounded-lg bg-[#F4F6F9] border border-slate-200/80">
+                <span class="block text-[10px] uppercase tracking-wider font-semibold text-[#0089A7]">Lifecycle Guidelines</span>
+                <span class="font-mono-tech text-xs font-semibold text-[#0F2C59]">GAMP 5</span>
+              </div>
+              <div class="p-3 rounded-lg bg-[#F4F6F9] border border-slate-200/80">
+                <span class="block text-[10px] uppercase tracking-wider font-semibold text-[#0089A7]">Qualification</span>
+                <span class="font-mono-tech text-xs font-semibold text-[#0F2C59]">ISPE Baselines Vol. 5</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Pillar 4: Mechanical Design -->
+          <div class="reveal reveal-delay-4 rounded-2xl border border-slate-200 bg-white p-6 hover:border-[#00A8CC]/50 hover:shadow-[0_18px_36px_-22px_rgba(15,44,89,0.22)] transition-all">
+            <div class="w-11 h-11 rounded-xl bg-[#0F2C59] text-[#38D0EE] flex items-center justify-center mb-5">
+              <i data-lucide="drafting-compass" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-display text-base font-bold text-[#0F2C59] mb-1">Mechanical Design</h3>
+            <p class="text-xs text-slate-500 mb-4">Vessels &amp; thermal exchangers</p>
+            <div class="space-y-2.5">
+              <div class="p-3 rounded-lg bg-[#F4F6F9] border border-slate-200/80">
+                <span class="block text-[10px] uppercase tracking-wider font-semibold text-[#0089A7]">Pressure Vessels</span>
+                <span class="font-mono-tech text-xs font-semibold text-[#0F2C59]">ASME Section VIII Div. 1</span>
+              </div>
+              <div class="p-3 rounded-lg bg-[#F4F6F9] border border-slate-200/80">
+                <span class="block text-[10px] uppercase tracking-wider font-semibold text-[#0089A7]">Bioprocess Equipment</span>
+                <span class="font-mono-tech text-xs font-semibold text-[#0F2C59]">ASME BPE</span>
+              </div>
+              <div class="p-3 rounded-lg bg-[#F4F6F9] border border-slate-200/80">
+                <span class="block text-[10px] uppercase tracking-wider font-semibold text-[#0089A7]">Heat Exchangers</span>
+                <span class="font-mono-tech text-xs font-semibold text-[#0F2C59]">TEMA Standards</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Documentation Package Strip -->
+        <div class="reveal rounded-2xl bg-[#F4F6F9] border border-slate-200 p-6 sm:p-8">
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6">
+            <div>
+              <p class="font-mono-tech text-[11px] font-bold tracking-[0.16em] text-[#00A8CC] uppercase">Traceable Deliverables</p>
+              <h3 class="font-display text-xl sm:text-2xl font-bold text-[#0F2C59] mt-1">Documentation Package</h3>
+            </div>
+            <p class="text-xs sm:text-sm text-[#4A5568] max-w-md">
+              Comprehensive pre-dispatch inspection records and qualification protocols supplied for applicable systems.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3">
+            <div class="bg-white rounded-xl border border-slate-200/90 p-4 text-center hover:border-[#00A8CC] transition-colors">
+              <div class="w-9 h-9 mx-auto rounded-lg bg-[#E6F7FB] text-[#00A8CC] flex items-center justify-center mb-2.5">
+                <i data-lucide="file-spreadsheet" class="w-4 h-4"></i>
+              </div>
+              <p class="font-mono-tech text-sm font-bold text-[#0F2C59]">QAP</p>
+              <p class="text-[11px] text-slate-500 mt-1">Quality Assurance Plan</p>
+            </div>
+
+            <div class="bg-white rounded-xl border border-slate-200/90 p-4 text-center hover:border-[#00A8CC] transition-colors">
+              <div class="w-9 h-9 mx-auto rounded-lg bg-[#E6F7FB] text-[#00A8CC] flex items-center justify-center mb-2.5">
+                <i data-lucide="clipboard-list" class="w-4 h-4"></i>
+              </div>
+              <p class="font-mono-tech text-sm font-bold text-[#0F2C59]">Test Reports</p>
+              <p class="text-[11px] text-slate-500 mt-1">Internal Pre-Dispatch</p>
+            </div>
+
+            <div class="bg-white rounded-xl border border-slate-200/90 p-4 text-center hover:border-[#00A8CC] transition-colors">
+              <div class="w-9 h-9 mx-auto rounded-lg bg-[#E6F7FB] text-[#00A8CC] flex items-center justify-center mb-2.5">
+                <i data-lucide="pencil-ruler" class="w-4 h-4"></i>
+              </div>
+              <p class="font-mono-tech text-sm font-bold text-[#0F2C59]">DQ</p>
+              <p class="text-[11px] text-slate-500 mt-1">Design Qualification</p>
+            </div>
+
+            <div class="bg-white rounded-xl border border-slate-200/90 p-4 text-center hover:border-[#00A8CC] transition-colors">
+              <div class="w-9 h-9 mx-auto rounded-lg bg-[#E6F7FB] text-[#00A8CC] flex items-center justify-center mb-2.5">
+                <i data-lucide="wrench" class="w-4 h-4"></i>
+              </div>
+              <p class="font-mono-tech text-sm font-bold text-[#0F2C59]">IQ</p>
+              <p class="text-[11px] text-slate-500 mt-1">Installation Qualification</p>
+            </div>
+
+            <div class="bg-white rounded-xl border border-slate-200/90 p-4 text-center hover:border-[#00A8CC] transition-colors">
+              <div class="w-9 h-9 mx-auto rounded-lg bg-[#E6F7FB] text-[#00A8CC] flex items-center justify-center mb-2.5">
+                <i data-lucide="gauge" class="w-4 h-4"></i>
+              </div>
+              <p class="font-mono-tech text-sm font-bold text-[#0F2C59]">OQ</p>
+              <p class="text-[11px] text-slate-500 mt-1">Operational Qualification</p>
+            </div>
+
+            <div class="bg-white rounded-xl border border-slate-200/90 p-4 text-center hover:border-[#00A8CC] transition-colors">
+              <div class="w-9 h-9 mx-auto rounded-lg bg-[#0F2C59] text-[#38D0EE] flex items-center justify-center mb-2.5">
+                <i data-lucide="badge-check" class="w-4 h-4"></i>
+              </div>
+              <p class="font-mono-tech text-sm font-bold text-[#0F2C59]">FAT</p>
+              <p class="text-[11px] text-slate-500 mt-1">Factory Acceptance Test</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         ANNUAL MAINTENANCE CONTRACTS (AMC) & LIFECYCLE SUPPORT
+    ====================================================================== -->
+    <section id="amc" class="py-20 lg:py-24 bg-[#F4F6F9]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="relative rounded-3xl amc-surface text-white overflow-hidden shadow-[0_28px_60px_-24px_rgba(9,28,58,0.45)] reveal">
+          <div class="absolute inset-0 blueprint-grid pointer-events-none"></div>
+
+          <div class="relative p-8 sm:p-12 lg:p-14 grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+            <!-- Left Copy -->
+            <div class="lg:col-span-5 space-y-5">
+              <p class="font-mono-tech text-xs font-bold tracking-[0.16em] text-[#38D0EE] uppercase">
+                07 / LIFECYCLE SUPPORT
+              </p>
+              <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-white tracking-tight leading-tight">
+                Annual Maintenance Contracts (AMC)
+              </h2>
+              <p class="text-sm sm:text-base text-slate-200 leading-relaxed">
+                Inspection-focused lifecycle support designed to safeguard equipment readiness, process efficiency, and audit preparedness across all installed process and utility units.
+              </p>
+              <div class="pt-2">
+                <button
+                  type="button"
+                  data-inquire-product="AMC Support"
+                  class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-[#00A8CC] hover:bg-[#0094B5] text-white text-sm sm:text-base font-semibold shadow-[0_12px_28px_-10px_rgba(0,168,204,0.8)] transition-all hover:-translate-y-0.5"
+                >
+                  Enquire About AMC Plans
+                  <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                </button>
+              </div>
+            </div>
+
+            <!-- Right 4-Pillar AMC Grid -->
+            <div class="lg:col-span-7 grid sm:grid-cols-2 gap-4">
+
+              <div class="rounded-2xl bg-white/10 backdrop-blur-sm border border-white/15 p-5 hover:bg-white/14 transition-colors">
+                <div class="flex items-center justify-between mb-3">
+                  <div class="w-10 h-10 rounded-xl bg-[#00A8CC]/20 border border-[#38D0EE]/30 text-[#38D0EE] flex items-center justify-center">
+                    <i data-lucide="search-check" class="w-5 h-5"></i>
+                  </div>
+                  <span class="font-mono-tech text-xs text-slate-400">01</span>
+                </div>
+                <h3 class="font-display text-base font-bold text-white mb-1.5">Machine Inspection</h3>
+                <p class="text-sm text-slate-300 leading-relaxed">
+                  Systematic machine inspection and operational-readiness checks across critical assemblies.
+                </p>
+              </div>
+
+              <div class="rounded-2xl bg-white/10 backdrop-blur-sm border border-white/15 p-5 hover:bg-white/14 transition-colors">
+                <div class="flex items-center justify-between mb-3">
+                  <div class="w-10 h-10 rounded-xl bg-[#00A8CC]/20 border border-[#38D0EE]/30 text-[#38D0EE] flex items-center justify-center">
+                    <i data-lucide="activity" class="w-5 h-5"></i>
+                  </div>
+                  <span class="font-mono-tech text-xs text-slate-400">02</span>
+                </div>
+                <h3 class="font-display text-base font-bold text-white mb-1.5">Efficiency &amp; Functional Testing</h3>
+                <p class="text-sm text-slate-300 leading-relaxed">
+                  Performance-efficiency evaluation and functional testing to verify consistent system operation.
+                </p>
+              </div>
+
+              <div class="rounded-2xl bg-white/10 backdrop-blur-sm border border-white/15 p-5 hover:bg-white/14 transition-colors">
+                <div class="flex items-center justify-between mb-3">
+                  <div class="w-10 h-10 rounded-xl bg-[#00A8CC]/20 border border-[#38D0EE]/30 text-[#38D0EE] flex items-center justify-center">
+                    <i data-lucide="bar-chart-3" class="w-5 h-5"></i>
+                  </div>
+                  <span class="font-mono-tech text-xs text-slate-400">03</span>
+                </div>
+                <h3 class="font-display text-base font-bold text-white mb-1.5">KPI Benchmarking</h3>
+                <p class="text-sm text-slate-300 leading-relaxed">
+                  KPI measurement against defined operational benchmarks to track reliability over time.
+                </p>
+              </div>
+
+              <div class="rounded-2xl bg-white/10 backdrop-blur-sm border border-white/15 p-5 hover:bg-white/14 transition-colors">
+                <div class="flex items-center justify-between mb-3">
+                  <div class="w-10 h-10 rounded-xl bg-[#00A8CC]/20 border border-[#38D0EE]/30 text-[#38D0EE] flex items-center justify-center">
+                    <i data-lucide="file-warning" class="w-5 h-5"></i>
+                  </div>
+                  <span class="font-mono-tech text-xs text-slate-400">04</span>
+                </div>
+                <h3 class="font-display text-base font-bold text-white mb-1.5">Deviation Documentation</h3>
+                <p class="text-sm text-slate-300 leading-relaxed">
+                  Structured documentation of observed deviations to enable timely corrective action.
+                </p>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         CONTACT & INQUIRY SECTION
+    ====================================================================== -->
+    <section id="contact" class="py-20 lg:py-28 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <!-- Header -->
+        <div class="max-w-2xl mb-12 reveal">
+          <p class="font-mono-tech text-xs font-bold tracking-[0.16em] text-[#00A8CC] uppercase mb-2.5">
+            START A TECHNICAL DISCUSSION
+          </p>
+          <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-[#0F2C59] tracking-tight">
+            Contact &amp; Product Inquiry
+          </h2>
+          <p class="text-base text-[#4A5568] mt-3 leading-relaxed">
+            Share your project specifications, capacity requirements, or AMC needs. Our engineering team will review and follow up directly.
+          </p>
+        </div>
+
+        <div class="grid lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+
+          <!-- Left Column: Official Company Info + Embedded Map -->
+          <div class="lg:col-span-5 space-y-6 reveal">
+            <div class="rounded-2xl bg-[#F4F6F9] border border-slate-200/90 p-6 sm:p-7 space-y-6">
+              <div>
+                <p class="font-display text-xl font-extrabold text-[#0F2C59]">SJ ENGINEERING</p>
+                <p class="text-xs font-semibold text-[#0089A7] tracking-wide mt-1">
+                  Precision. Performance. Perfection. | Manufacturing. Fabrication. Design. Solutions.
+                </p>
+              </div>
+
+              <div class="space-y-5">
+                <!-- Address -->
+                <div class="flex items-start gap-3.5">
+                  <div class="w-10 h-10 rounded-xl bg-white border border-slate-200 flex items-center justify-center text-[#00A8CC] shrink-0">
+                    <i data-lucide="map-pin" class="w-5 h-5"></i>
+                  </div>
+                  <div>
+                    <p class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-0.5">Factory Address</p>
+                    <p class="text-sm font-medium text-[#0F2C59] leading-relaxed">
+                      Unit No. DV/240/1, Devdal Mamta Compound, Kaman Road, Vasai East - 401208, Maharashtra, India
+                    </p>
+                    <p class="text-xs text-[#4A5568] mt-1">4,200 sq. ft. factory in Vasai + Mumbai office</p>
+                  </div>
+                </div>
+
+                <!-- Email -->
+                <div class="flex items-start gap-3.5">
+                  <div class="w-10 h-10 rounded-xl bg-white border border-slate-200 flex items-center justify-center text-[#00A8CC] shrink-0">
+                    <i data-lucide="mail" class="w-5 h-5"></i>
+                  </div>
+                  <div class="min-w-0">
+                    <p class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-0.5">Email</p>
+                    <a href="mailto:sjengineering23526@gmail.com" class="text-sm font-semibold text-[#0F2C59] hover:text-[#00A8CC] break-all transition-colors">
+                      sjengineering23526@gmail.com
+                    </a>
+                    <button
+                      type="button"
+                      data-copy="sjengineering23526@gmail.com"
+                      class="mt-1 flex items-center gap-1 text-xs font-medium text-slate-500 hover:text-[#00A8CC] transition-colors"
+                    >
+                      <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+                      <span class="copy-label">Copy email</span>
+                    </button>
+                  </div>
+                </div>
+
+                <!-- GST No. -->
+                <div class="flex items-start gap-3.5">
+                  <div class="w-10 h-10 rounded-xl bg-white border border-slate-200 flex items-center justify-center text-[#00A8CC] shrink-0">
+                    <i data-lucide="receipt" class="w-5 h-5"></i>
+                  </div>
+                  <div>
+                    <p class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-0.5">GST Registration No.</p>
+                    <div class="flex items-center gap-2.5">
+                      <span class="font-mono-tech text-sm font-bold text-[#0F2C59]">27AFZFS0416E1ZR</span>
+                      <button
+                        type="button"
+                        data-copy="27AFZFS0416E1ZR"
+                        class="inline-flex items-center gap-1 text-xs font-medium text-slate-500 hover:text-[#00A8CC] transition-colors"
+                        title="Copy GST Number"
+                      >
+                        <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+                        <span class="copy-label">Copy</span>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Embedded Google Map for Vasai East - 401208 -->
+            <div class="rounded-2xl overflow-hidden border border-slate-200 bg-[#F4F6F9] shadow-sm">
+              <div class="relative aspect-[16/10] w-full">
+                <iframe
+                  title="SJ Engineering Location Map — Vasai East 401208"
+                  src="https://maps.google.com/maps?q=Devdal%20Mamta%20Compound%2C%20Kaman%20Road%2C%20Vasai%20East%2C%20Maharashtra%20401208&t=&z=14&ie=UTF8&iwloc=&output=embed"
+                  class="w-full h-full border-0"
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                  allowfullscreen
+                ></iframe>
+              </div>
+              <div class="px-4 py-3 bg-white border-t border-slate-200 flex items-center justify-between gap-2 text-xs">
+                <span class="font-medium text-[#4A5568]">Vasai East - 401208, Maharashtra</span>
+                <a
+                  href="https://www.google.com/maps/search/?api=1&query=Devdal+Mamta+Compound,+Kaman+Road,+Vasai+East+401208,+Maharashtra,+India"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center gap-1 font-semibold text-[#00A8CC] hover:text-[#0F2C59] transition-colors shrink-0"
+                >
+                  Open in Maps
+                  <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Working Inquiry Form -->
+          <div class="lg:col-span-7 reveal reveal-delay-1">
+            <div id="inquiry-form-card" class="rounded-2xl bg-white border border-slate-200 shadow-[0_20px_50px_-28px_rgba(15,44,89,0.28)] p-6 sm:p-8 lg:p-9 transition-shadow">
+
+              <form id="inquiry-form" novalidate class="space-y-5">
+                <div class="grid sm:grid-cols-2 gap-5">
+                  <div>
+                    <label for="inquiry-name" class="block text-sm font-semibold text-[#0F2C59] mb-1.5">
+                      Full Name <span class="text-red-500">*</span>
+                    </label>
+                    <input
+                      type="text"
+                      id="inquiry-name"
+                      name="name"
+                      required
+                      autocomplete="name"
+                      placeholder="Your full name"
+                      class="field-input w-full px-4 py-2.5 rounded-lg border border-slate-300 bg-white text-sm text-[#0F2C59] placeholder:text-slate-400"
+                    />
+                    <p id="inquiry-name-error" class="hidden mt-1 text-xs font-medium text-red-600"></p>
+                  </div>
+
+                  <div>
+                    <label for="inquiry-company" class="block text-sm font-semibold text-[#0F2C59] mb-1.5">
+                      Company Name <span class="text-red-500">*</span>
+                    </label>
+                    <input
+                      type="text"
+                      id="inquiry-company"
+                      name="company"
+                      required
+                      autocomplete="organization"
+                      placeholder="Your company / organisation"
+                      class="field-input w-full px-4 py-2.5 rounded-lg border border-slate-300 bg-white text-sm text-[#0F2C59] placeholder:text-slate-400"
+                    />
+                    <p id="inquiry-company-error" class="hidden mt-1 text-xs font-medium text-red-600"></p>
+                  </div>
+                </div>
+
+                <div class="grid sm:grid-cols-2 gap-5">
+                  <div>
+                    <label for="inquiry-email" class="block text-sm font-semibold text-[#0F2C59] mb-1.5">
+                      Business Email <span class="text-red-500">*</span>
+                    </label>
+                    <input
+                      type="email"
+                      id="inquiry-email"
+                      name="email"
+                      required
+                      autocomplete="email"
+                      placeholder="you@company.com"
+                      class="field-input w-full px-4 py-2.5 rounded-lg border border-slate-300 bg-white text-sm text-[#0F2C59] placeholder:text-slate-400"
+                    />
+                    <p id="inquiry-email-error" class="hidden mt-1 text-xs font-medium text-red-600"></p>
+                  </div>
+
+                  <div>
+                    <label for="inquiry-phone" class="block text-sm font-semibold text-[#0F2C59] mb-1.5">
+                      Phone <span class="text-slate-400 font-normal text-xs">(Optional)</span>
+                    </label>
+                    <input
+                      type="tel"
+                      id="inquiry-phone"
+                      name="phone"
+                      autocomplete="tel"
+                      placeholder="+91 ..."
+                      class="field-input w-full px-4 py-2.5 rounded-lg border border-slate-300 bg-white text-sm text-[#0F2C59] placeholder:text-slate-400"
+                    />
+                    <p id="inquiry-phone-error" class="hidden mt-1 text-xs font-medium text-red-600"></p>
+                  </div>
+                </div>
+
+                <div>
+                  <label for="inquiry-product" class="block text-sm font-semibold text-[#0F2C59] mb-1.5">
+                    Select Product / Service <span class="text-red-500">*</span>
+                  </label>
+                  <select
+                    id="inquiry-product"
+                    name="product"
+                    required
+                    class="field-input w-full px-4 py-2.5 rounded-lg border border-slate-300 bg-white text-sm text-[#0F2C59]"
+                  >
+                    <option value="">-- Choose a product or service --</option>
+                    <option value="MCDP">MCDP (Multi Column Distillation Plant — WFI)</option>
+                    <option value="PSG">PSG (Pure Steam Generator)</option>
+                    <option value="Liquid Oral Plant">Liquid Oral Plant (Formulation Systems)</option>
+                    <option value="Sterile Vessels/Storage Tanks">Sterile Vessels/Storage Tanks</option>
+                    <option value="CIP/SIP">CIP/SIP Systems</option>
+                    <option value="POU WFI Cooler">POU WFI Cooler</option>
+                    <option value="AMC Support">AMC Support (Annual Maintenance Contract)</option>
+                    <option value="General Inquiry">General Inquiry</option>
+                  </select>
+                  <p id="inquiry-product-error" class="hidden mt-1 text-xs font-medium text-red-600"></p>
+                </div>
+
+                <div>
+                  <label for="inquiry-message" class="block text-sm font-semibold text-[#0F2C59] mb-1.5">
+                    Message / Project Details <span class="text-red-500">*</span>
+                  </label>
+                  <textarea
+                    id="inquiry-message"
+                    name="message"
+                    rows="5"
+                    required
+                    placeholder="Share required capacity (e.g., LPH / kg/hr / litres), application, automation preferences, or documentation requirements..."
+                    class="field-input w-full px-4 py-3 rounded-lg border border-slate-300 bg-white text-sm text-[#0F2C59] placeholder:text-slate-400 resize-y"
+                  ></textarea>
+                  <p id="inquiry-message-error" class="hidden mt-1 text-xs font-medium text-red-600"></p>
+                </div>
+
+                <div class="pt-1 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                  <button
+                    type="submit"
+                    class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl bg-[#0F2C59] hover:bg-[#163A70] text-white text-sm font-semibold shadow-lg transition-all hover:-translate-y-0.5"
+                  >
+                    Submit Inquiry
+                    <i data-lucide="send" class="w-4 h-4 text-[#38D0EE]"></i>
+                  </button>
+                  <span class="text-xs text-slate-500">Direct email: sjengineering23526@gmail.com</span>
+                </div>
+
+                <!-- Required technical disclaimer note -->
+                <p class="pt-4 border-t border-slate-100 text-xs text-slate-500 leading-relaxed">
+                  <strong>Note:</strong> Product configurations, capacities, automation features and documentation are subject to project specifications and confirmation during technical discussions.
+                </p>
+              </form>
+
+              <!-- Success Confirmation State -->
+              <div id="inquiry-success" class="hidden text-center py-8 px-4 space-y-5">
+                <div class="w-16 h-16 mx-auto rounded-full bg-emerald-50 border border-emerald-200 flex items-center justify-center text-emerald-600">
+                  <i data-lucide="check-circle-2" class="w-9 h-9"></i>
+                </div>
+                <div>
+                  <h3 id="inquiry-success-title" class="font-display text-2xl font-extrabold text-[#0F2C59]">Inquiry Ready &amp; Recorded</h3>
+                  <p id="inquiry-success-copy" class="text-sm text-[#4A5568] mt-2 max-w-md mx-auto leading-relaxed">
+                    Thank you for reaching out to SJ Engineering. Your technical inquiry details are verified below. Click <strong class="text-[#0F2C59]">Open in Email Client</strong> to dispatch directly to <span class="font-medium text-[#0F2C59]">sjengineering23526@gmail.com</span>.
+                  </p>
+                </div>
+
+                <div id="inquiry-success-summary" class="max-w-lg mx-auto rounded-xl bg-[#F4F6F9] border border-slate-200 p-4"></div>
+
+                <div class="flex flex-wrap items-center justify-center gap-3 pt-2">
+                  <a
+                    id="inquiry-mailto-btn"
+                    href="mailto:sjengineering23526@gmail.com"
+                    class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-[#00A8CC] hover:bg-[#0089A7] text-white text-sm font-semibold shadow-sm transition-colors"
+                  >
+                    <i data-lucide="mail" class="w-4 h-4"></i>
+                    Open in Email Client
+                  </a>
+                  <button
+                    type="button"
+                    id="inquiry-reset-btn"
+                    class="inline-flex items-center gap-2 px-5 py-3 rounded-xl border border-slate-300 bg-white hover:bg-[#F4F6F9] text-[#0F2C59] text-sm font-semibold transition-colors"
+                  >
+                    Send Another Inquiry
+                  </button>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =====================================================================
+       FOOTER
+  ====================================================================== -->
+  <footer class="bg-[#091C3A] text-slate-300 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 lg:py-16">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-8">
+
+        <!-- Brand Summary -->
+        <div class="lg:col-span-4 space-y-4">
+          <a href="#home" class="inline-flex items-center gap-3">
+            <svg viewBox="0 0 100 100" class="w-10 h-10 shrink-0" aria-hidden="true">
+              <polygon points="32,5 68,5 95,32 95,68 68,95 32,95 5,68 5,32" fill="#0F2C59" stroke="#FFFFFF" stroke-width="5" />
+              <path d="M47 21 L34 21 L22 33 L22 49 L47 49 L47 72 L34 79 L21 66" fill="none" stroke="#38D0EE" stroke-width="4.5" stroke-linecap="square" />
+              <path d="M55 52 L55 79 L70 79 L80 68 L80 39" fill="none" stroke="#38D0EE" stroke-width="4.5" stroke-linecap="square" />
+              <circle cx="80" cy="29" r="3" fill="#38D0EE" />
+            </svg>
+            <div>
+              <span class="block font-display text-lg font-extrabold text-white tracking-tight leading-none">SJ ENGINEERING</span>
+              <span class="block text-[10px] font-semibold tracking-[0.14em] text-[#38D0EE] uppercase mt-1">Precision. Performance. Perfection.</span>
+            </div>
+          </a>
+          <p class="text-sm text-slate-400 leading-relaxed max-w-sm">
+            Manufacturing. Fabrication. Design. Solutions. Engineering process and utility equipment for pharmaceutical, cosmetics, food &amp; beverage, and dairy industries.
+          </p>
+          <p class="font-mono-tech text-xs text-slate-400">
+            GST No.: <span class="text-white font-semibold">27AFZFS0416E1ZR</span>
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="lg:col-span-2">
+          <h4 class="font-display text-sm font-bold text-white uppercase tracking-wider mb-4">Quick Links</h4>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="#home" class="hover:text-[#38D0EE] transition-colors">Home</a></li>
+            <li><a href="#about" class="hover:text-[#38D0EE] transition-colors">About Us</a></li>
+            <li><a href="#products" class="hover:text-[#38D0EE] transition-colors">Products</a></li>
+            <li><a href="#standards" class="hover:text-[#38D0EE] transition-colors">Standards &amp; Quality</a></li>
+            <li><a href="#amc" class="hover:text-[#38D0EE] transition-colors">AMC Support</a></li>
+            <li><a href="#contact" class="hover:text-[#38D0EE] transition-colors">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Equipment Links -->
+        <div class="lg:col-span-3">
+          <h4 class="font-display text-sm font-bold text-white uppercase tracking-wider mb-4">Equipment Range</h4>
+          <ul class="space-y-2.5 text-sm">
+            <li><button type="button" data-open-product="mcdp" class="text-left hover:text-[#38D0EE] transition-colors">Multi Column Distillation Plant</button></li>
+            <li><button type="button" data-open-product="psg" class="text-left hover:text-[#38D0EE] transition-colors">Pure Steam Generator (PSG)</button></li>
+            <li><button type="button" data-open-product="liquid-oral" class="text-left hover:text-[#38D0EE] transition-colors">Liquid Oral Manufacturing Plant</button></li>
+            <li><button type="button" data-open-product="sterile-vessels" class="text-left hover:text-[#38D0EE] transition-colors">Sterile Vessels &amp; Storage Tanks</button></li>
+            <li><button type="button" data-open-product="cip-sip" class="text-left hover:text-[#38D0EE] transition-colors">CIP &amp; SIP Systems</button></li>
+            <li><button type="button" data-open-product="pou-wfi" class="text-left hover:text-[#38D0EE] transition-colors">Point-of-Use (POU) WFI Cooler</button></li>
+          </ul>
+        </div>
+
+        <!-- Contact Details -->
+        <div class="lg:col-span-3 space-y-3">
+          <h4 class="font-display text-sm font-bold text-white uppercase tracking-wider mb-4">Contact Info</h4>
+          <p class="text-sm text-slate-400 leading-relaxed flex items-start gap-2.5">
+            <i data-lucide="map-pin" class="w-4 h-4 text-[#38D0EE] shrink-0 mt-1"></i>
+            <span>Unit No. DV/240/1, Devdal Mamta Compound, Kaman Road, Vasai East - 401208, Maharashtra, India</span>
+          </p>
+          <p class="text-sm flex items-center gap-2.5">
+            <i data-lucide="mail" class="w-4 h-4 text-[#38D0EE] shrink-0"></i>
+            <a href="mailto:sjengineering23526@gmail.com" class="text-slate-300 hover:text-[#38D0EE] break-all transition-colors">sjengineering23526@gmail.com</a>
+          </p>
+          <p class="text-xs text-slate-500 pt-2">
+            4,200 sq. ft. factory in Vasai + Mumbai office
+          </p>
+        </div>
+
+      </div>
+
+      <div class="mt-12 pt-8 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+        <p>&copy; 2026 SJ Engineering. All rights reserved.</p>
+        <p class="text-slate-500 text-center sm:text-right">
+          Specifications subject to confirmation during technical discussions.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       PRODUCT DETAIL MODAL
+  ====================================================================== -->
+  <div
+    id="product-modal"
+    class="modal-backdrop fixed inset-0 z-50 bg-[#091C3A]/70 backdrop-blur-sm flex items-center justify-center p-3 sm:p-6"
+    role="dialog"
+    aria-modal="true"
+    aria-hidden="true"
+    aria-labelledby="product-modal-title"
+  >
+    <div class="modal-panel modal-scroll w-full max-w-4xl max-h-[90vh] overflow-y-auto rounded-2xl bg-white shadow-2xl border border-slate-200">
+      <div id="product-modal-content"></div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       QUICK "GET A QUOTE" MODAL
+  ====================================================================== -->
+  <div
+    id="quote-modal"
+    class="modal-backdrop fixed inset-0 z-50 bg-[#091C3A]/70 backdrop-blur-sm flex items-center justify-center p-3 sm:p-6"
+    role="dialog"
+    aria-modal="true"
+    aria-hidden="true"
+    aria-labelledby="quote-modal-title"
+  >
+    <div class="modal-panel modal-scroll w-full max-w-xl max-h-[90vh] overflow-y-auto rounded-2xl bg-white shadow-2xl border border-slate-200">
+      <div class="sticky top-0 z-10 flex items-center justify-between gap-4 px-6 py-4 bg-white border-b border-slate-200">
+        <div>
+          <p class="font-mono-tech text-[11px] font-semibold tracking-wider text-[#00A8CC] uppercase">Quick Quotation</p>
+          <h3 id="quote-modal-title" class="font-display text-lg font-bold text-[#0F2C59]">Request a Quote from SJ Engineering</h3>
+        </div>
+        <button type="button" data-close-modal="quote-modal" class="p-2 rounded-lg text-slate-500 hover:text-[#0F2C59] hover:bg-slate-100 transition-colors" aria-label="Close quote modal">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <div class="p-6">
+        <form id="quote-form" novalidate class="space-y-4">
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label for="quote-name" class="block text-xs font-semibold text-[#0F2C59] mb-1">Full Name <span class="text-red-500">*</span></label>
+              <input type="text" id="quote-name" required placeholder="Your full name" class="field-input w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm text-[#0F2C59]" />
+              <p id="quote-name-error" class="hidden mt-1 text-xs text-red-600"></p>
+            </div>
+            <div>
+              <label for="quote-company" class="block text-xs font-semibold text-[#0F2C59] mb-1">Company Name <span class="text-red-500">*</span></label>
+              <input type="text" id="quote-company" required placeholder="Organisation name" class="field-input w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm text-[#0F2C59]" />
+              <p id="quote-company-error" class="hidden mt-1 text-xs text-red-600"></p>
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label for="quote-email" class="block text-xs font-semibold text-[#0F2C59] mb-1">Email <span class="text-red-500">*</span></label>
+              <input type="email" id="quote-email" required placeholder="you@company.com" class="field-input w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm text-[#0F2C59]" />
+              <p id="quote-email-error" class="hidden mt-1 text-xs text-red-600"></p>
+            </div>
+            <div>
+              <label for="quote-phone" class="block text-xs font-semibold text-[#0F2C59] mb-1">Phone <span class="text-slate-400 font-normal">(Optional)</span></label>
+              <input type="tel" id="quote-phone" placeholder="+91 ..." class="field-input w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm text-[#0F2C59]" />
+              <p id="quote-phone-error" class="hidden mt-1 text-xs text-red-600"></p>
+            </div>
+          </div>
+
+          <div>
+            <label for="quote-product" class="block text-xs font-semibold text-[#0F2C59] mb-1">Product / Service <span class="text-red-500">*</span></label>
+            <select id="quote-product" required class="field-input w-full px-3.5 py-2.5 rounded-lg border border-slate-300 bg-white text-sm text-[#0F2C59]">
+              <option value="">-- Choose a product or service --</option>
+              <option value="MCDP">MCDP</option>
+              <option value="PSG">PSG</option>
+              <option value="Liquid Oral Plant">Liquid Oral Plant</option>
+              <option value="Sterile Vessels/Storage Tanks">Sterile Vessels/Storage Tanks</option>
+              <option value="CIP/SIP">CIP/SIP</option>
+              <option value="POU WFI Cooler">POU WFI Cooler</option>
+              <option value="AMC Support">AMC Support</option>
+              <option value="General Inquiry">General Inquiry</option>
+            </select>
+            <p id="quote-product-error" class="hidden mt-1 text-xs text-red-600"></p>
+          </div>
+
+          <div>
+            <label for="quote-message" class="block text-xs font-semibold text-[#0F2C59] mb-1">Requirement Summary <span class="text-red-500">*</span></label>
+            <textarea id="quote-message" rows="3" required placeholder="Capacity, quantity, or project timeline..." class="field-input w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm text-[#0F2C59] resize-y"></textarea>
+            <p id="quote-message-error" class="hidden mt-1 text-xs text-red-600"></p>
+          </div>
+
+          <button type="submit" class="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-[#00A8CC] hover:bg-[#0089A7] text-white text-sm font-semibold shadow-sm transition-colors">
+            Prepare Quotation Request
+            <i data-lucide="send" class="w-4 h-4"></i>
+          </button>
+          <p class="text-[11px] text-slate-500 text-center">
+            Configurations and capacities are subject to confirmation during technical discussions.
+          </p>
+        </form>
+
+        <div id="quote-success" class="hidden text-center py-6 space-y-4">
+          <div class="w-12 h-12 mx-auto rounded-full bg-emerald-50 border border-emerald-200 flex items-center justify-center text-emerald-600">
+            <i data-lucide="check-circle-2" class="w-7 h-7"></i>
+          </div>
+          <div>
+            <h4 id="quote-success-title" class="font-display text-xl font-bold text-[#0F2C59]">Quote Request Ready</h4>
+            <p id="quote-success-copy" class="text-xs text-[#4A5568] mt-1">Click below to send this directly via your email client to sjengineering23526@gmail.com.</p>
+          </div>
+          <div id="quote-success-summary" class="rounded-xl bg-[#F4F6F9] border border-slate-200 p-3.5"></div>
+          <div class="flex flex-wrap justify-center gap-2.5">
+            <a id="quote-mailto-btn" href="mailto:sjengineering23526@gmail.com" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-[#00A8CC] hover:bg-[#0089A7] text-white text-sm font-semibold">
+              <i data-lucide="mail" class="w-4 h-4"></i>
+              Open in Email Client
+            </a>
+            <button type="button" id="quote-reset-btn" class="px-4 py-2.5 rounded-lg border border-slate-300 text-sm font-semibold text-[#0F2C59] hover:bg-[#F4F6F9]">
+              New Quote
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="./js/products.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>
