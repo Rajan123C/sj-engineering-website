@@ -18,6 +18,11 @@
   --sj-ink: #0f172a;
 }
 
+html, body {
+  overflow-x: hidden;
+  max-width: 100%;
+}
+
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 84px;
@@ -27,7 +32,6 @@ html {
 }
 
 body {
-  overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
@@ -53,6 +57,11 @@ h1, h2, h3, h4, h5, .font-display {
     linear-gradient(to right, rgba(15, 44, 89, 0.04) 1px, transparent 1px),
     linear-gradient(to bottom, rgba(15, 44, 89, 0.04) 1px, transparent 1px);
   background-size: 36px 36px;
+}
+
+#home {
+  overflow-x: hidden;
+  max-width: 100%;
 }
 
 /* Hero Factory Photo Background + Stronger Dark Navy Overlay & Soft Blur */
@@ -86,7 +95,7 @@ h1, h2, h3, h4, h5, .font-display {
     linear-gradient(135deg, #091c3a 0%, #0f2c59 55%, #123768 100%);
 }
 
-@media (max-width: 767px) {
+@media (max-width: 640px) {
   .hero-factory-bg {
     background-position: center bottom;
   }
@@ -94,10 +103,12 @@ h1, h2, h3, h4, h5, .font-display {
   .hero-factory-overlay {
     background: linear-gradient(
       180deg,
-      rgba(15, 44, 89, 0.86) 0%,
-      rgba(15, 44, 89, 0.76) 55%,
-      rgba(15, 44, 89, 0.68) 100%
+      rgba(15, 44, 89, 0.90) 0%,
+      rgba(15, 44, 89, 0.88) 55%,
+      rgba(15, 44, 89, 0.85) 100%
     );
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
   }
 }
 
