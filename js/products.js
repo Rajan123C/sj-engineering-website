@@ -290,5 +290,52 @@ window.SJ_PRODUCTS = [
     ],
     standards: ['ASME BPE', 'TEMA', '21 CFR Part 11', 'ISPE Vol. 5'],
     docs: ['DQ', 'IQ', 'OQ', 'FAT']
+  },
+  {
+    id: 'water-storage-tank',
+    code: '07 / WATER STORAGE',
+    category: 'water-steam',
+    categoryLabel: 'Water & Steam',
+    title: 'Water Storage Tank (PW / WFI)',
+    shortTitle: 'Water Storage Tank',
+    subtitle: 'Hygienic stainless steel storage tanks for Purified Water (PW) and WFI.',
+    inquiryValue: 'Water Storage Tank',
+    capacityBadge: 'Custom Engineered',
+    highlightSpecs: [
+      { label: 'Capacity Range', value: 'Sized to Project Requirement' },
+      { label: 'Operating / Design', value: 'ASME Sec. VIII Div. 1 • ASME BPE' },
+      { label: 'Hygiene Integration', value: 'Spray Ball • Online CIP / SIP Ready' },
+      { label: 'Qualification Docs', value: 'QAP, DQ, IQ, OQ & FAT*' }
+    ],
+    image: './assets/water-storage-tank.jpg',
+    imageAlt: 'Vertical brushed 316L stainless steel PW/WFI Water Storage Tank inside a sterile pharmaceutical cleanroom',
+    icon: 'database',
+    summary:
+      'Hygienic stainless steel storage tanks engineered for Purified Water (PW) and Water for Injection (WFI) holding and distribution loops.',
+    fullDescription:
+      'SJ Engineering manufactures custom-engineered stainless steel Water Storage Tanks designed for Purified Water (PW) and Water for Injection (WFI) holding and distribution duties across pharmaceutical, cosmetics, food & beverage, and dairy facilities. Tanks are engineered around cGMP and ASME (BPE) / Section VIII Division 1 references and can be integrated with sanitary spray balls, vent filtration, loop piping, and online CIP/SIP systems.',
+    specs: [
+      { label: 'Application Duty', value: 'Purified Water (PW) & Water for Injection (WFI) storage' },
+      { label: 'Capacity Range', value: 'Custom-sized per project URS & loop demand' },
+      { label: 'Design Standards', value: 'cGMP, ASME (BPE) & ASME Section VIII Division 1' },
+      { label: 'Process Piping', value: 'ASME BPE / SA 270 sanitary connections' },
+      { label: 'Hygiene Integration', value: 'Compatible with spray ball cleaning, vent filter & online CIP/SIP' },
+      { label: 'Automation Option', value: 'PLC-based monitoring aligned with 21 CFR Part 11 (optional)' },
+      { label: 'Documentation', value: 'QAP, Internal Test Reports, DQ, IQ, OQ & FAT (as applicable)' }
+    ],
+    features: [
+      'Hygienic stainless steel construction designed for PW & WFI storage loops.',
+      'Engineered around cGMP, ASME (BPE), and ASME Section VIII Division 1 standards.',
+      'Compatible with vent filtration, spray ball cleaning, and online CIP/SIP.',
+      'Documentation package (QAP, internal test reports, DQ, IQ, OQ & FAT) for applicable systems.'
+    ],
+    processSteps: [
+      { step: '01', label: 'High-Purity Inlet', detail: 'Receives PW / WFI feed from generation system' },
+      { step: '02', label: 'Hygienic Holding', detail: 'Sanitary vessel geometry with vent filter protection' },
+      { step: '03', label: 'Loop Distribution', detail: 'Supplies continuous feed to plant use points' },
+      { step: '04', label: 'CIP / SIP Ready', detail: 'Supports spray ball cleaning & sterilisation cycles' }
+    ],
+    standards: ['cGMP', 'ASME BPE', 'ASME Sec. VIII', 'SA 270'],
+    docs: ['QAP', 'DQ', 'IQ', 'OQ', 'FAT']
   }
 ];

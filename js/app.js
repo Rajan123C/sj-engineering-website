@@ -352,7 +352,7 @@
           <i data-lucide="info" class="w-4 h-4 text-[#0F2C59] shrink-0 mt-0.5"></i>
           <p class="text-xs text-[#4A5568] leading-relaxed">
             Product configurations, capacities, automation features and documentation are subject to project specifications and confirmation during technical discussions.
-            ${product.id === 'cip-sip' ? ' *Documentation scope (including qualification protocols) is finalized per project URS and technical discussion.' : ''}
+            ${product.id === 'cip-sip' || product.id === 'water-storage-tank' ? ' *Documentation scope (including qualification protocols) is finalized per project URS and technical discussion.' : ''}
           </p>
         </div>
       </div>

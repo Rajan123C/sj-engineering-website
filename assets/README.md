@@ -16,3 +16,4 @@ All asset paths use relative URLs (`./assets/...`) so the site deploys cleanly o
 | `sterile-vessels.jpg` | Sterile Vessels (Process Vessels & Storage Tanks) card & modal | 4:3 |
 | `cip-sip-system.jpg` | CIP & SIP Systems card & modal | 4:3 |
 | `pou-wfi-cooler-v2.jpg` | Point-of-Use (POU) WFI Cooler sterile cleanroom card & modal | 4:3 |
+| `water-storage-tank.jpg` | Water Storage Tank (PW / WFI) cleanroom card & modal | 4:3 |
