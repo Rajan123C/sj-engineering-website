@@ -112,17 +112,24 @@ h1, h2, h3, h4, h5, .font-display {
   }
 }
 
-/* Sticky Navbar Scrolled State */
+/* Top Fixed Scroll Progress Bar */
+#scroll-progress {
+  transform-origin: left center;
+  transform: scaleX(0);
+  will-change: transform;
+}
+
+/* Sticky Navbar Scrolled State (Crisp Frosted Glass) */
 #site-header {
-  transition: background-color 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease, backdrop-filter 0.3s ease;
 }
 
 #site-header.scrolled {
-  background-color: rgba(255, 255, 255, 0.96);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
-  border-color: var(--sj-border);
-  box-shadow: 0 8px 28px -12px rgba(15, 44, 89, 0.16);
+  background-color: rgba(255, 255, 255, 0.90);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-color: rgba(226, 232, 240, 0.9);
+  box-shadow: 0 10px 30px -10px rgba(15, 44, 89, 0.16);
 }
 
 /* Active Nav Link */
@@ -154,20 +161,22 @@ h1, h2, h3, h4, h5, .font-display {
   transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1),
               box-shadow 0.32s cubic-bezier(0.22, 1, 0.36, 1),
               border-color 0.28s ease;
+  will-change: transform;
 }
 
 .product-card:hover {
   transform: translateY(-6px);
-  box-shadow: 0 24px 44px -18px rgba(15, 44, 89, 0.18);
-  border-color: rgba(0, 168, 204, 0.48);
+  box-shadow: 0 26px 48px -18px rgba(15, 44, 89, 0.20), 0 0 0 1px rgba(0, 168, 204, 0.28);
+  border-color: rgba(0, 168, 204, 0.55);
 }
 
 .product-card .product-img {
-  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+  transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
 }
 
 .product-card:hover .product-img {
-  transform: scale(1.045);
+  transform: scale(1.05);
 }
 
 /* Filter Pill Transition */
@@ -182,29 +191,48 @@ h1, h2, h3, h4, h5, .font-display {
   box-shadow: 0 8px 18px -8px rgba(15, 44, 89, 0.45);
 }
 
-/* Reveal Animations */
-.reveal {
+/* Reveal Animations (Hardware-accelerated) */
+.reveal,
+.reveal-left,
+.reveal-right {
   opacity: 0;
-  transform: translateY(22px);
   transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
               transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
   will-change: opacity, transform;
 }
 
-.reveal.is-visible {
-  opacity: 1;
-  transform: translateY(0);
+.reveal {
+  transform: translate3d(0, 24px, 0);
 }
 
-.reveal-delay-1 { transition-delay: 0.08s; }
-.reveal-delay-2 { transition-delay: 0.16s; }
-.reveal-delay-3 { transition-delay: 0.24s; }
-.reveal-delay-4 { transition-delay: 0.32s; }
+.reveal-left {
+  transform: translate3d(-24px, 0, 0);
+}
+
+.reveal-right {
+  transform: translate3d(24px, 0, 0);
+}
+
+.reveal.is-visible,
+.reveal-left.is-visible,
+.reveal-right.is-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+.reveal-delay-1 { transition-delay: 0.07s; }
+.reveal-delay-2 { transition-delay: 0.14s; }
+.reveal-delay-3 { transition-delay: 0.21s; }
+.reveal-delay-4 { transition-delay: 0.28s; }
+.reveal-delay-5 { transition-delay: 0.35s; }
+.reveal-delay-6 { transition-delay: 0.42s; }
 
 /* Respect Reduced Motion */
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .reveal {
+  .reveal,
+  .reveal-left,
+  .reveal-right {
     opacity: 1;
     transform: none;
     transition: none;
@@ -212,6 +240,85 @@ h1, h2, h3, h4, h5, .font-display {
   .product-card, .product-card .product-img {
     transition: none;
   }
+}
+
+/* Smooth Accessible FAQ Accordion */
+.faq-content {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.faq-item.open .faq-content {
+  grid-template-rows: 1fr;
+}
+
+.faq-inner {
+  overflow: hidden;
+  min-height: 0;
+}
+
+.faq-body {
+  opacity: 0;
+  transition: opacity 0.24s ease;
+}
+
+.faq-item.open .faq-body {
+  opacity: 1;
+}
+
+.faq-chevron {
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.faq-item.open .faq-chevron {
+  transform: rotate(180deg);
+}
+
+.faq-item.open {
+  border-color: rgba(0, 168, 204, 0.5);
+  box-shadow: 0 16px 32px -22px rgba(15, 44, 89, 0.22);
+}
+
+/* Floating Quick-Action Buttons */
+.fab-control {
+  opacity: 0;
+  transform: translate3d(0, 14px, 0) scale(0.95);
+  pointer-events: none;
+  transition: opacity 0.28s ease, transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.2s ease;
+}
+
+.fab-control.visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0) scale(1);
+  pointer-events: auto;
+}
+
+/* Engineering Workflow Timeline Connecting Line */
+@media (min-width: 1024px) {
+  .workflow-track::before {
+    content: '';
+    position: absolute;
+    top: 34px;
+    left: 10%;
+    right: 10%;
+    height: 2px;
+    background: linear-gradient(90deg, rgba(0, 168, 204, 0.25) 0%, #00a8cc 50%, rgba(56, 208, 238, 0.45) 100%);
+    pointer-events: none;
+  }
+}
+
+/* Industry Card Hover Accent */
+.industry-card {
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 0.28s ease,
+              border-color 0.28s ease;
+}
+
+.industry-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(0, 168, 204, 0.5);
+  box-shadow: 0 20px 40px -22px rgba(15, 44, 89, 0.22);
 }
 
 /* Modal Transitions */

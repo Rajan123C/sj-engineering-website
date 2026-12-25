@@ -18,6 +18,12 @@ window.SJ_PRODUCTS = [
     subtitle: 'A staged distillation system for producing Water for Injection (WFI).',
     inquiryValue: 'MCDP',
     capacityBadge: '50–6,000 LPH',
+    highlightSpecs: [
+      { label: 'Capacity Range', value: '50 – 6,000 LPH' },
+      { label: 'Operating / Design', value: 'Staged Distillation • Heat Recovery' },
+      { label: 'Automation Compliance', value: 'PLC • 21 CFR Part 11' },
+      { label: 'Qualification Docs', value: 'DQ, IQ, OQ & FAT' }
+    ],
     image: './assets/mcdp-wfi.jpg',
     imageAlt: 'Multi Column Distillation Plant (MCDP) stainless steel skid for WFI generation',
     icon: 'droplets',
@@ -59,6 +65,12 @@ window.SJ_PRODUCTS = [
     subtitle: 'Pure steam for sterilisation and critical hygiene applications.',
     inquiryValue: 'PSG',
     capacityBadge: '50–3,000 kg/hr',
+    highlightSpecs: [
+      { label: 'Capacity Range', value: '50 – 3,000 kg/hr' },
+      { label: 'Operating / Design', value: '3 kg/cm² Sterile Pure Steam' },
+      { label: 'Automation Compliance', value: 'PLC • 21 CFR Part 11' },
+      { label: 'Qualification Docs', value: 'DQ, IQ, OQ & FAT' }
+    ],
     image: './assets/psg-steam.jpg',
     imageAlt: 'Pure Steam Generator (PSG) vertical stainless steel skid inside a cleanroom',
     icon: 'flame',
@@ -100,6 +112,12 @@ window.SJ_PRODUCTS = [
     subtitle: 'A configurable syrup manufacturing process for batch production.',
     inquiryValue: 'Liquid Oral Plant',
     capacityBadge: '100–20,000 L',
+    highlightSpecs: [
+      { label: 'Capacity Range', value: '100 – 20,000 Litres' },
+      { label: 'Operating / Design', value: 'Vacuum-Rated • Sterilisable Vessels' },
+      { label: 'Automation Compliance', value: 'PLC • 21 CFR Part 11' },
+      { label: 'Qualification Docs', value: 'DQ, IQ, OQ & FAT' }
+    ],
     image: './assets/liquid-oral-plant.jpg',
     imageAlt: 'Liquid Oral Manufacturing Plant with interconnected stainless steel mixing and storage vessels',
     icon: 'flask-conical',
@@ -143,6 +161,12 @@ window.SJ_PRODUCTS = [
     subtitle: 'Manufacturing and holding vessels for liquid injectable applications.',
     inquiryValue: 'Sterile Vessels/Storage Tanks',
     capacityBadge: 'Custom Engineered',
+    highlightSpecs: [
+      { label: 'Capacity Range', value: 'Per Project Specification' },
+      { label: 'Operating / Design', value: 'Online CIP/SIP • High-Grade Filtration' },
+      { label: 'Automation Compliance', value: 'PLC • 21 CFR Part 11' },
+      { label: 'Qualification Docs', value: 'DQ, IQ, OQ & FAT' }
+    ],
     image: './assets/sterile-vessels.jpg',
     imageAlt: 'Sterile stainless steel process and holding vessel inside a cleanroom facility',
     icon: 'cylinder',
@@ -184,6 +208,12 @@ window.SJ_PRODUCTS = [
     subtitle: 'Automated cleaning-in-place and sterilisation-in-place solutions.',
     inquiryValue: 'CIP/SIP',
     capacityBadge: 'GAMP 5 Aligned',
+    highlightSpecs: [
+      { label: 'Capacity Range', value: 'Sized to Vessels & Loops' },
+      { label: 'Operating / Design', value: 'No-Disassembly CIP • Steam SIP' },
+      { label: 'Automation Compliance', value: 'PLC • 21 CFR Part 11 • GAMP 5' },
+      { label: 'Qualification Docs', value: 'Per Project URS & Discussion' }
+    ],
     image: './assets/cip-sip-system.jpg',
     imageAlt: 'Mobile stainless steel CIP and SIP skid unit with sanitary pump and PLC panel',
     icon: 'sparkles',
@@ -224,6 +254,12 @@ window.SJ_PRODUCTS = [
     subtitle: 'Cooling at the point where high-purity water is required.',
     inquiryValue: 'POU WFI Cooler',
     capacityBadge: 'Point-of-Use',
+    highlightSpecs: [
+      { label: 'Capacity Range', value: 'Per Application Point Demand' },
+      { label: 'Operating / Design', value: 'TEMA / ASME BPE Referenced Cooler' },
+      { label: 'Automation Compliance', value: 'PLC • 21 CFR Part 11' },
+      { label: 'Qualification Docs', value: 'DQ, IQ, OQ & FAT' }
+    ],
     image: './assets/pou-wfi-cooler.jpg',
     imageAlt: 'Stainless steel Point-of-Use (POU) WFI Cooler cabinet with sanitary heat exchanger coil and PLC panel',
     icon: 'thermometer-snowflake',

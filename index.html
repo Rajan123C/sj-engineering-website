@@ -50,6 +50,9 @@
 </head>
 <body class="bg-white text-[#4A5568] antialiased selection:bg-[#00A8CC]/20 selection:text-[#0F2C59]">
 
+  <!-- Fixed Precision-Cyan Scroll Progress Bar -->
+  <div id="scroll-progress" class="fixed top-0 left-0 right-0 h-[3px] bg-gradient-to-r from-[#00A8CC] via-[#38D0EE] to-[#00A8CC] z-50 pointer-events-none" aria-hidden="true"></div>
+
   <!-- =====================================================================
        STICKY HEADER / NAVBAR
   ====================================================================== -->
@@ -235,49 +238,65 @@
     </section>
 
     <!-- =====================================================================
-         KEY TRUST BADGES / STATS STRIP (Below Hero)
+         ANIMATED STATS / TRUST COUNTER STRIP (Below Hero)
     ====================================================================== -->
-    <section aria-label="Key Credentials" class="relative z-10 -mt-12 lg:-mt-14 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="bg-white rounded-2xl border border-slate-200 shadow-[0_18px_45px_-22px_rgba(15,44,89,0.28)] overflow-hidden">
+    <section id="stats-strip" aria-label="Key Capacity & Facility Highlights" class="relative z-10 -mt-12 lg:-mt-14 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bg-white rounded-2xl border border-slate-200 shadow-[0_20px_50px_-24px_rgba(15,44,89,0.28)] overflow-hidden">
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 divide-y sm:divide-y-0 sm:divide-x divide-slate-200/80">
 
-          <div class="flex items-start gap-4 p-5 sm:p-6">
+          <div class="flex items-start gap-4 p-5 sm:p-6 hover:bg-[#F4F6F9]/50 transition-colors">
             <div class="w-11 h-11 rounded-xl bg-[#E6F7FB] text-[#00A8CC] flex items-center justify-center shrink-0">
               <i data-lucide="factory" class="w-5 h-5"></i>
             </div>
-            <div>
-              <p class="font-display text-lg font-extrabold text-[#0F2C59] leading-tight">4,200 Sq. Ft. Facility</p>
-              <p class="text-xs text-[#4A5568] mt-1">Vasai factory &amp; Mumbai office</p>
+            <div class="min-w-0">
+              <p class="font-display text-xl font-extrabold text-[#0F2C59] leading-tight">
+                <span data-count-to="4200" data-count-suffix="">4,200</span>
+                <span class="text-sm font-bold text-[#0089A7]"> Sq. Ft.</span>
+              </p>
+              <p class="text-xs font-semibold text-[#0F2C59] mt-0.5">Vasai Facility</p>
+              <p class="text-[11px] text-[#4A5568] mt-0.5">Vasai factory &amp; Mumbai office</p>
             </div>
           </div>
 
-          <div class="flex items-start gap-4 p-5 sm:p-6">
+          <div class="flex items-start gap-4 p-5 sm:p-6 hover:bg-[#F4F6F9]/50 transition-colors">
             <div class="w-11 h-11 rounded-xl bg-[#E6F7FB] text-[#00A8CC] flex items-center justify-center shrink-0">
-              <i data-lucide="shield-check" class="w-5 h-5"></i>
+              <i data-lucide="droplets" class="w-5 h-5"></i>
             </div>
-            <div>
-              <p class="font-display text-lg font-extrabold text-[#0F2C59] leading-tight">cGMP &amp; ASME (BPE)</p>
-              <p class="text-xs text-[#4A5568] mt-1">Aligned design &amp; fabrication</p>
+            <div class="min-w-0">
+              <p class="font-display text-xl font-extrabold text-[#0F2C59] leading-tight">
+                <span>50–</span><span data-count-to="6000">6,000</span>
+                <span class="text-sm font-bold text-[#0089A7]"> LPH</span>
+              </p>
+              <p class="text-xs font-semibold text-[#0F2C59] mt-0.5">WFI Capacity</p>
+              <p class="text-[11px] text-[#4A5568] mt-0.5">Multi Column Distillation (MCDP)</p>
             </div>
           </div>
 
-          <div class="flex items-start gap-4 p-5 sm:p-6">
+          <div class="flex items-start gap-4 p-5 sm:p-6 hover:bg-[#F4F6F9]/50 transition-colors">
             <div class="w-11 h-11 rounded-xl bg-[#E6F7FB] text-[#00A8CC] flex items-center justify-center shrink-0">
-              <i data-lucide="cpu" class="w-5 h-5"></i>
+              <i data-lucide="flame" class="w-5 h-5"></i>
             </div>
-            <div>
-              <p class="font-display text-lg font-extrabold text-[#0F2C59] leading-tight">21 CFR Part 11</p>
-              <p class="text-xs text-[#4A5568] mt-1">PLC automation &amp; online printing</p>
+            <div class="min-w-0">
+              <p class="font-display text-xl font-extrabold text-[#0F2C59] leading-tight">
+                <span>50–</span><span data-count-to="3000">3,000</span>
+                <span class="text-sm font-bold text-[#0089A7]"> kg/hr</span>
+              </p>
+              <p class="text-xs font-semibold text-[#0F2C59] mt-0.5">Pure Steam</p>
+              <p class="text-[11px] text-[#4A5568] mt-0.5">Sterile steam at 3 kg/cm²</p>
             </div>
           </div>
 
-          <div class="flex items-start gap-4 p-5 sm:p-6">
+          <div class="flex items-start gap-4 p-5 sm:p-6 hover:bg-[#F4F6F9]/50 transition-colors">
             <div class="w-11 h-11 rounded-xl bg-[#E6F7FB] text-[#00A8CC] flex items-center justify-center shrink-0">
-              <i data-lucide="file-check-2" class="w-5 h-5"></i>
+              <i data-lucide="flask-conical" class="w-5 h-5"></i>
             </div>
-            <div>
-              <p class="font-display text-lg font-extrabold text-[#0F2C59] leading-tight">DQ, IQ, OQ &amp; FAT</p>
-              <p class="text-xs text-[#4A5568] mt-1">Qualification documentation</p>
+            <div class="min-w-0">
+              <p class="font-display text-xl font-extrabold text-[#0F2C59] leading-tight">
+                <span>100–</span><span data-count-to="20000">20,000</span>
+                <span class="text-sm font-bold text-[#0089A7]"> L</span>
+              </p>
+              <p class="text-xs font-semibold text-[#0F2C59] mt-0.5">Liquid Oral Batch</p>
+              <p class="text-[11px] text-[#4A5568] mt-0.5">Configurable formulation plants</p>
             </div>
           </div>
 
@@ -288,13 +307,13 @@
     <!-- =====================================================================
          ABOUT US SECTION (01 / COMPANY)
     ====================================================================== -->
-    <section id="about" class="py-20 lg:py-28 bg-white">
+    <section id="about" class="py-20 lg:py-28 bg-white overflow-x-hidden">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
         <div class="grid lg:grid-cols-12 gap-12 lg:gap-16 items-center">
 
           <!-- Left Visual Column -->
-          <div class="lg:col-span-5 reveal">
+          <div class="lg:col-span-5 reveal-left">
             <div class="tech-frame">
               <div class="rounded-2xl overflow-hidden border border-slate-200 bg-[#F4F6F9] shadow-[0_20px_45px_-22px_rgba(15,44,89,0.22)]">
                 <img
@@ -316,37 +335,31 @@
               </div>
             </div>
 
-            <!-- Industries Served Grid -->
-            <div class="mt-6 grid grid-cols-2 gap-3">
-              <div class="flex items-center gap-3 p-3.5 rounded-xl bg-[#F4F6F9] border border-slate-200/80">
-                <div class="w-9 h-9 rounded-lg bg-white border border-slate-200 flex items-center justify-center text-[#0F2C59] shrink-0">
-                  <i data-lucide="pill" class="w-4 h-4 text-[#00A8CC]"></i>
+            <!-- Compact Qualification & Compliance Strip -->
+            <div class="mt-6 rounded-xl bg-[#F4F6F9] border border-slate-200/80 p-4 flex flex-wrap items-center justify-between gap-3">
+              <div class="flex items-center gap-2.5">
+                <div class="w-9 h-9 rounded-lg bg-white border border-slate-200 flex items-center justify-center text-[#00A8CC] shrink-0">
+                  <i data-lucide="shield-check" class="w-4 h-4"></i>
                 </div>
-                <span class="text-sm font-semibold text-[#0F2C59]">Pharmaceutical</span>
+                <div class="leading-tight">
+                  <p class="text-xs font-bold text-[#0F2C59]">cGMP &amp; ASME (BPE)</p>
+                  <p class="text-[11px] text-[#4A5568]">Design &amp; fabrication aligned</p>
+                </div>
               </div>
-              <div class="flex items-center gap-3 p-3.5 rounded-xl bg-[#F4F6F9] border border-slate-200/80">
-                <div class="w-9 h-9 rounded-lg bg-white border border-slate-200 flex items-center justify-center text-[#0F2C59] shrink-0">
-                  <i data-lucide="sparkles" class="w-4 h-4 text-[#00A8CC]"></i>
+              <div class="flex items-center gap-2.5">
+                <div class="w-9 h-9 rounded-lg bg-white border border-slate-200 flex items-center justify-center text-[#00A8CC] shrink-0">
+                  <i data-lucide="file-check-2" class="w-4 h-4"></i>
                 </div>
-                <span class="text-sm font-semibold text-[#0F2C59]">Cosmetics</span>
-              </div>
-              <div class="flex items-center gap-3 p-3.5 rounded-xl bg-[#F4F6F9] border border-slate-200/80">
-                <div class="w-9 h-9 rounded-lg bg-white border border-slate-200 flex items-center justify-center text-[#0F2C59] shrink-0">
-                  <i data-lucide="utensils" class="w-4 h-4 text-[#00A8CC]"></i>
+                <div class="leading-tight">
+                  <p class="text-xs font-bold text-[#0F2C59]">DQ, IQ, OQ &amp; FAT</p>
+                  <p class="text-[11px] text-[#4A5568]">Traceable documentation</p>
                 </div>
-                <span class="text-sm font-semibold text-[#0F2C59]">Food &amp; Beverage</span>
-              </div>
-              <div class="flex items-center gap-3 p-3.5 rounded-xl bg-[#F4F6F9] border border-slate-200/80">
-                <div class="w-9 h-9 rounded-lg bg-white border border-slate-200 flex items-center justify-center text-[#0F2C59] shrink-0">
-                  <i data-lucide="milk" class="w-4 h-4 text-[#00A8CC]"></i>
-                </div>
-                <span class="text-sm font-semibold text-[#0F2C59]">Dairy</span>
               </div>
             </div>
           </div>
 
           <!-- Right Content Column -->
-          <div class="lg:col-span-7 space-y-6 reveal reveal-delay-1">
+          <div class="lg:col-span-7 space-y-6 reveal-right reveal-delay-1">
             <div>
               <p class="font-mono-tech text-xs font-bold tracking-[0.16em] text-[#00A8CC] uppercase mb-2.5">
                 01 / COMPANY
@@ -405,14 +418,93 @@
     </section>
 
     <!-- =====================================================================
+         INDUSTRIES WE SERVE (UPGRADED DEDICATED CARDS)
+    ====================================================================== -->
+    <section id="industries" class="py-20 lg:py-24 bg-[#F4F6F9] border-t border-slate-200/80">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mx-auto text-center mb-12 reveal">
+          <p class="font-mono-tech text-xs font-bold tracking-[0.16em] text-[#00A8CC] uppercase mb-2.5">
+            REGULATED SECTORS
+          </p>
+          <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-[#0F2C59] tracking-tight">
+            Industries We Serve
+          </h2>
+          <p class="text-base text-[#4A5568] mt-3 leading-relaxed">
+            Purpose-built process equipment, storage vessels, and utility systems engineered around hygiene, safety, and regulatory documentation.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+          <div class="industry-card reveal reveal-delay-1 rounded-2xl bg-white border border-slate-200/90 p-6 flex flex-col">
+            <div class="w-12 h-12 rounded-xl bg-[#0F2C59] text-[#38D0EE] flex items-center justify-center mb-5">
+              <i data-lucide="pill" class="w-6 h-6"></i>
+            </div>
+            <h3 class="font-display text-lg font-bold text-[#0F2C59] mb-2">Pharmaceutical</h3>
+            <p class="text-sm text-[#4A5568] leading-relaxed flex-1">
+              WFI generation (MCDP), Pure Steam (PSG), sterile injectable vessels, liquid oral plants, and POU coolers aligned with cGMP &amp; 21 CFR Part 11.
+            </p>
+            <div class="mt-4 pt-3 border-t border-slate-100 flex flex-wrap gap-1.5">
+              <span class="font-mono-tech text-[10px] font-semibold px-2 py-0.5 rounded bg-[#E6F7FB] text-[#0F2C59]">cGMP</span>
+              <span class="font-mono-tech text-[10px] font-semibold px-2 py-0.5 rounded bg-[#E6F7FB] text-[#0F2C59]">ASME BPE</span>
+            </div>
+          </div>
+
+          <div class="industry-card reveal reveal-delay-2 rounded-2xl bg-white border border-slate-200/90 p-6 flex flex-col">
+            <div class="w-12 h-12 rounded-xl bg-[#0F2C59] text-[#38D0EE] flex items-center justify-center mb-5">
+              <i data-lucide="sparkles" class="w-6 h-6"></i>
+            </div>
+            <h3 class="font-display text-lg font-bold text-[#0F2C59] mb-2">Cosmetics</h3>
+            <p class="text-sm text-[#4A5568] leading-relaxed flex-1">
+              Configurable formulation vessels, sanitary mixing systems, and storage tanks supporting clean, repeatable batch production.
+            </p>
+            <div class="mt-4 pt-3 border-t border-slate-100 flex flex-wrap gap-1.5">
+              <span class="font-mono-tech text-[10px] font-semibold px-2 py-0.5 rounded bg-[#E6F7FB] text-[#0F2C59]">Hygienic Design</span>
+              <span class="font-mono-tech text-[10px] font-semibold px-2 py-0.5 rounded bg-[#E6F7FB] text-[#0F2C59]">CIP Ready</span>
+            </div>
+          </div>
+
+          <div class="industry-card reveal reveal-delay-3 rounded-2xl bg-white border border-slate-200/90 p-6 flex flex-col">
+            <div class="w-12 h-12 rounded-xl bg-[#0F2C59] text-[#38D0EE] flex items-center justify-center mb-5">
+              <i data-lucide="utensils" class="w-6 h-6"></i>
+            </div>
+            <h3 class="font-display text-lg font-bold text-[#0F2C59] mb-2">Food &amp; Beverage</h3>
+            <p class="text-sm text-[#4A5568] leading-relaxed flex-1">
+              Stainless steel process equipment, sanitary piping, and automated cleaning loops built to protect product quality and process uptime.
+            </p>
+            <div class="mt-4 pt-3 border-t border-slate-100 flex flex-wrap gap-1.5">
+              <span class="font-mono-tech text-[10px] font-semibold px-2 py-0.5 rounded bg-[#E6F7FB] text-[#0F2C59]">3-A</span>
+              <span class="font-mono-tech text-[10px] font-semibold px-2 py-0.5 rounded bg-[#E6F7FB] text-[#0F2C59]">ISO 14159</span>
+            </div>
+          </div>
+
+          <div class="industry-card reveal reveal-delay-4 rounded-2xl bg-white border border-slate-200/90 p-6 flex flex-col">
+            <div class="w-12 h-12 rounded-xl bg-[#0F2C59] text-[#38D0EE] flex items-center justify-center mb-5">
+              <i data-lucide="milk" class="w-6 h-6"></i>
+            </div>
+            <h3 class="font-display text-lg font-bold text-[#0F2C59] mb-2">Dairy</h3>
+            <p class="text-sm text-[#4A5568] leading-relaxed flex-1">
+              Process vessels, holding tanks, and Clean-in-Place (CIP) compatible utility systems engineered for stringent hygiene requirements.
+            </p>
+            <div class="mt-4 pt-3 border-t border-slate-100 flex flex-wrap gap-1.5">
+              <span class="font-mono-tech text-[10px] font-semibold px-2 py-0.5 rounded bg-[#E6F7FB] text-[#0F2C59]">Sanitary SS</span>
+              <span class="font-mono-tech text-[10px] font-semibold px-2 py-0.5 rounded bg-[#E6F7FB] text-[#0F2C59]">CIP / SIP</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
          PRODUCTS & SOLUTIONS SHOWCASE
     ====================================================================== -->
-    <section id="products" class="py-20 lg:py-28 bg-[#F4F6F9] border-y border-slate-200/80 blueprint-grid-light">
+    <section id="products" class="py-20 lg:py-28 bg-white border-t border-slate-200/80 blueprint-grid-light">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
         <!-- Section Header -->
-        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12 reveal">
-          <div class="max-w-2xl">
+        <div class="flex flex-col xl:flex-row xl:items-end justify-between gap-6 mb-12 reveal">
+          <div class="max-w-xl">
             <p class="font-mono-tech text-xs font-bold tracking-[0.16em] text-[#00A8CC] uppercase mb-2.5">
               02 – 06 / EQUIPMENT CATALOGUE
             </p>
@@ -425,14 +517,14 @@
           </div>
 
           <!-- Category Filter Pills -->
-          <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1" role="group" aria-label="Filter products by category">
+          <div class="flex items-center gap-2 overflow-x-auto lg:overflow-visible lg:flex-wrap no-scrollbar pb-1 shrink-0" role="group" aria-label="Filter products by category">
             <button
               type="button"
               data-filter="all"
               aria-pressed="true"
               class="filter-btn active shrink-0 px-4 py-2 rounded-full border border-slate-200 bg-white text-sm font-semibold text-[#0F2C59] hover:border-[#0F2C59]"
             >
-              All Systems (6)
+              All Systems
             </button>
             <button
               type="button"
@@ -440,7 +532,7 @@
               aria-pressed="false"
               class="filter-btn shrink-0 px-4 py-2 rounded-full border border-slate-200 bg-white text-sm font-semibold text-[#4A5568] hover:border-[#0F2C59] hover:text-[#0F2C59]"
             >
-              Water &amp; Pure Steam
+              Water &amp; Steam
             </button>
             <button
               type="button"
@@ -465,7 +557,7 @@
         <div id="products-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7"></div>
 
         <!-- Technical Disclaimer Note -->
-        <div class="mt-10 rounded-xl bg-white border border-slate-200/90 px-5 py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div class="mt-10 rounded-xl bg-[#F4F6F9] border border-slate-200/90 px-5 py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
           <p class="text-xs sm:text-sm text-[#4A5568] flex items-start sm:items-center gap-2.5">
             <i data-lucide="info" class="w-4 h-4 text-[#00A8CC] shrink-0 mt-0.5 sm:mt-0"></i>
             <span>Product configurations, capacities, automation features and documentation are subject to project specifications and confirmation during technical discussions.</span>
@@ -479,9 +571,82 @@
     </section>
 
     <!-- =====================================================================
+         OUR ENGINEERING WORKFLOW TIMELINE SECTION (NEW)
+    ====================================================================== -->
+    <section id="workflow" class="relative py-20 lg:py-28 bg-[#0F2C59] text-white overflow-hidden">
+      <div class="absolute inset-0 blueprint-grid pointer-events-none" aria-hidden="true"></div>
+
+      <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mx-auto text-center mb-14 lg:mb-16 reveal">
+          <p class="font-mono-tech text-xs font-bold tracking-[0.16em] text-[#38D0EE] uppercase mb-2.5">
+            END-TO-END EXECUTION
+          </p>
+          <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
+            Our Engineering Workflow
+          </h2>
+          <p class="text-base text-slate-200 mt-3 leading-relaxed">
+            A structured, quality-driven process from initial design optimisation through manufacturing, qualification documentation, and lifecycle support.
+          </p>
+        </div>
+
+        <div class="workflow-track relative grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-6">
+
+          <!-- Step 1 -->
+          <div class="reveal reveal-delay-1 relative flex flex-col items-center lg:text-center text-left sm:items-start lg:items-center">
+            <div class="relative z-10 w-[68px] h-[68px] rounded-2xl bg-[#091C3A] border-2 border-[#00A8CC] text-[#38D0EE] flex items-center justify-center shadow-[0_12px_28px_-10px_rgba(0,168,204,0.55)] mb-5">
+              <i data-lucide="drafting-compass" class="w-7 h-7"></i>
+              <span class="absolute -top-2.5 -right-2.5 w-7 h-7 rounded-full bg-[#00A8CC] text-white font-mono-tech text-[11px] font-bold flex items-center justify-center shadow-md">01</span>
+            </div>
+            <h3 class="font-display text-lg font-bold text-white mb-2">Design &amp; Optimization</h3>
+            <p class="text-sm text-slate-300 leading-relaxed max-w-xs">
+              Delivered by our skilled engineers and draughtsmen, aligned with ASME (BPE), Section VIII Div. 1, and cGMP design standards.
+            </p>
+          </div>
+
+          <!-- Step 2 -->
+          <div class="reveal reveal-delay-2 relative flex flex-col items-center lg:text-center text-left sm:items-start lg:items-center">
+            <div class="relative z-10 w-[68px] h-[68px] rounded-2xl bg-[#091C3A] border-2 border-[#00A8CC] text-[#38D0EE] flex items-center justify-center shadow-[0_12px_28px_-10px_rgba(0,168,204,0.55)] mb-5">
+              <i data-lucide="factory" class="w-7 h-7"></i>
+              <span class="absolute -top-2.5 -right-2.5 w-7 h-7 rounded-full bg-[#00A8CC] text-white font-mono-tech text-[11px] font-bold flex items-center justify-center shadow-md">02</span>
+            </div>
+            <h3 class="font-display text-lg font-bold text-white mb-2">Fabrication &amp; Build</h3>
+            <p class="text-sm text-slate-300 leading-relaxed max-w-xs">
+              Precision fabrication, sanitary assembly, and integration at our 4,200 sq. ft. factory in Vasai East, Maharashtra.
+            </p>
+          </div>
+
+          <!-- Step 3 -->
+          <div class="reveal reveal-delay-3 relative flex flex-col items-center lg:text-center text-left sm:items-start lg:items-center">
+            <div class="relative z-10 w-[68px] h-[68px] rounded-2xl bg-[#091C3A] border-2 border-[#00A8CC] text-[#38D0EE] flex items-center justify-center shadow-[0_12px_28px_-10px_rgba(0,168,204,0.55)] mb-5">
+              <i data-lucide="file-check-2" class="w-7 h-7"></i>
+              <span class="absolute -top-2.5 -right-2.5 w-7 h-7 rounded-full bg-[#00A8CC] text-white font-mono-tech text-[11px] font-bold flex items-center justify-center shadow-md">03</span>
+            </div>
+            <h3 class="font-display text-lg font-bold text-white mb-2">QAP &amp; Qualification</h3>
+            <p class="text-sm text-slate-300 leading-relaxed max-w-xs">
+              QAP and internal test reports prior to dispatch, plus DQ, IQ, OQ, and FAT documentation packages for applicable systems.
+            </p>
+          </div>
+
+          <!-- Step 4 -->
+          <div class="reveal reveal-delay-4 relative flex flex-col items-center lg:text-center text-left sm:items-start lg:items-center">
+            <div class="relative z-10 w-[68px] h-[68px] rounded-2xl bg-[#091C3A] border-2 border-[#38D0EE] text-[#38D0EE] flex items-center justify-center shadow-[0_12px_28px_-10px_rgba(56,208,238,0.55)] mb-5">
+              <i data-lucide="shield-check" class="w-7 h-7"></i>
+              <span class="absolute -top-2.5 -right-2.5 w-7 h-7 rounded-full bg-[#38D0EE] text-[#091C3A] font-mono-tech text-[11px] font-bold flex items-center justify-center shadow-md">04</span>
+            </div>
+            <h3 class="font-display text-lg font-bold text-white mb-2">Lifecycle AMC Support</h3>
+            <p class="text-sm text-slate-300 leading-relaxed max-w-xs">
+              Ongoing machine inspection, functional testing, KPI benchmarking, and deviation documentation for corrective action.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
          STANDARDS, QUALITY & DOCUMENTATION SECTION
     ====================================================================== -->
-    <section id="standards" class="py-20 lg:py-28 bg-white">
+    <section id="standards" class="py-20 lg:py-28 bg-[#F4F6F9]">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
         <!-- Header -->
@@ -590,7 +755,7 @@
         </div>
 
         <!-- Documentation Package Strip -->
-        <div class="reveal rounded-2xl bg-[#F4F6F9] border border-slate-200 p-6 sm:p-8">
+        <div class="reveal rounded-2xl bg-white border border-slate-200 p-6 sm:p-8 shadow-sm">
           <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6">
             <div>
               <p class="font-mono-tech text-[11px] font-bold tracking-[0.16em] text-[#00A8CC] uppercase">Traceable Deliverables</p>
@@ -658,7 +823,7 @@
     <!-- =====================================================================
          ANNUAL MAINTENANCE CONTRACTS (AMC) & LIFECYCLE SUPPORT
     ====================================================================== -->
-    <section id="amc" class="py-20 lg:py-24 bg-[#F4F6F9]">
+    <section id="amc" class="py-20 lg:py-28 bg-white">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="relative rounded-3xl amc-surface text-white overflow-hidden shadow-[0_28px_60px_-24px_rgba(9,28,58,0.45)] reveal">
           <div class="absolute inset-0 blueprint-grid pointer-events-none"></div>
@@ -746,6 +911,138 @@
             </div>
           </div>
         </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         FAQ ACCORDION SECTION (NEW)
+    ====================================================================== -->
+    <section id="faq" class="py-20 lg:py-28 bg-[#F4F6F9] border-t border-slate-200/80">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <div class="text-center mb-12 reveal">
+          <p class="font-mono-tech text-xs font-bold tracking-[0.16em] text-[#00A8CC] uppercase mb-2.5">
+            COMMON QUESTIONS
+          </p>
+          <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-[#0F2C59] tracking-tight">
+            Frequently Asked Questions
+          </h2>
+          <p class="text-base text-[#4A5568] mt-3 leading-relaxed">
+            Quick answers on equipment capacities, automation, qualification packages, and lifecycle AMC coverage.
+          </p>
+        </div>
+
+        <div class="space-y-3.5 reveal reveal-delay-1">
+
+          <!-- FAQ 1 -->
+          <div class="faq-item open rounded-2xl bg-white border border-slate-200 overflow-hidden transition-all">
+            <button type="button" class="faq-trigger w-full flex items-center justify-between gap-4 px-5 sm:px-6 py-4 sm:py-5 text-left" aria-expanded="true">
+              <span class="font-display text-sm sm:text-base font-bold text-[#0F2C59]">
+                What capacity ranges are available across your equipment lines?
+              </span>
+              <i data-lucide="chevron-down" class="faq-chevron w-5 h-5 text-[#00A8CC] shrink-0"></i>
+            </button>
+            <div class="faq-content">
+              <div class="faq-inner">
+                <div class="faq-body px-5 sm:px-6 pb-5 text-sm text-[#4A5568] leading-relaxed">
+                  Standard catalogue ranges include <strong class="text-[#0F2C59]">50–6,000 LPH</strong> for Multi Column Distillation Plants (MCDP / WFI), <strong class="text-[#0F2C59]">50–3,000 kg/hr</strong> at 3 kg/cm² for Pure Steam Generators (PSG), and <strong class="text-[#0F2C59]">100–20,000 litres</strong> batch capacity for Liquid Oral Manufacturing Plants. Sterile vessels, CIP/SIP systems, and POU WFI coolers are configured to project requirements.
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 2 -->
+          <div class="faq-item rounded-2xl bg-white border border-slate-200 overflow-hidden transition-all">
+            <button type="button" class="faq-trigger w-full flex items-center justify-between gap-4 px-5 sm:px-6 py-4 sm:py-5 text-left" aria-expanded="false">
+              <span class="font-display text-sm sm:text-base font-bold text-[#0F2C59]">
+                Do your systems include PLC automation and 21 CFR Part 11 compliance?
+              </span>
+              <i data-lucide="chevron-down" class="faq-chevron w-5 h-5 text-[#00A8CC] shrink-0"></i>
+            </button>
+            <div class="faq-content">
+              <div class="faq-inner">
+                <div class="faq-body px-5 sm:px-6 pb-5 text-sm text-[#4A5568] leading-relaxed">
+                  Yes. Our source profile specifies PLC-based automatic control panels with online printing facilities (for MCDP and PSG) and <strong class="text-[#0F2C59]">21 CFR Part 11</strong> aligned automation across our utility, formulation, sterile vessel, CIP/SIP (also <strong class="text-[#0F2C59]">GAMP 5</strong> aligned), and POU WFI cooler systems. Exact control scope is confirmed during technical discussions.
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 3 -->
+          <div class="faq-item rounded-2xl bg-white border border-slate-200 overflow-hidden transition-all">
+            <button type="button" class="faq-trigger w-full flex items-center justify-between gap-4 px-5 sm:px-6 py-4 sm:py-5 text-left" aria-expanded="false">
+              <span class="font-display text-sm sm:text-base font-bold text-[#0F2C59]">
+                What qualification and quality documentation is supplied before dispatch?
+              </span>
+              <i data-lucide="chevron-down" class="faq-chevron w-5 h-5 text-[#00A8CC] shrink-0"></i>
+            </button>
+            <div class="faq-content">
+              <div class="faq-inner">
+                <div class="faq-body px-5 sm:px-6 pb-5 text-sm text-[#4A5568] leading-relaxed">
+                  We prepare <strong class="text-[#0F2C59]">QAP (Quality Assurance Plan)</strong> and <strong class="text-[#0F2C59]">internal test reports</strong> prior to dispatch, and provide <strong class="text-[#0F2C59]">DQ, IQ, OQ, and FAT</strong> qualification documentation packages for applicable systems.
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 4 -->
+          <div class="faq-item rounded-2xl bg-white border border-slate-200 overflow-hidden transition-all">
+            <button type="button" class="faq-trigger w-full flex items-center justify-between gap-4 px-5 sm:px-6 py-4 sm:py-5 text-left" aria-expanded="false">
+              <span class="font-display text-sm sm:text-base font-bold text-[#0F2C59]">
+                Which regulatory and mechanical design standards do you reference?
+              </span>
+              <i data-lucide="chevron-down" class="faq-chevron w-5 h-5 text-[#00A8CC] shrink-0"></i>
+            </button>
+            <div class="faq-content">
+              <div class="faq-inner">
+                <div class="faq-body px-5 sm:px-6 pb-5 text-sm text-[#4A5568] leading-relaxed">
+                  Our catalogue references <strong class="text-[#0F2C59]">cGMP, USFDA, EU, BP, WHO, FDA, EP, IP, USP, ASME (BPE), 3-A, ISPE Baselines (incl. Vol. 5), and ISO 14159</strong>, with piping referenced to <strong class="text-[#0F2C59]">ASME BPE / SA 270</strong> and <strong class="text-[#0F2C59]">ANSI B31.3</strong>, vessels to <strong class="text-[#0F2C59]">ASME Section VIII Division 1</strong>, and heat exchangers to <strong class="text-[#0F2C59]">TEMA</strong>.
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 5 -->
+          <div class="faq-item rounded-2xl bg-white border border-slate-200 overflow-hidden transition-all">
+            <button type="button" class="faq-trigger w-full flex items-center justify-between gap-4 px-5 sm:px-6 py-4 sm:py-5 text-left" aria-expanded="false">
+              <span class="font-display text-sm sm:text-base font-bold text-[#0F2C59]">
+                What is covered under Annual Maintenance Contracts (AMC)?
+              </span>
+              <i data-lucide="chevron-down" class="faq-chevron w-5 h-5 text-[#00A8CC] shrink-0"></i>
+            </button>
+            <div class="faq-content">
+              <div class="faq-inner">
+                <div class="faq-body px-5 sm:px-6 pb-5 text-sm text-[#4A5568] leading-relaxed">
+                  AMC lifecycle support covers systematic <strong class="text-[#0F2C59]">machine inspection</strong>, <strong class="text-[#0F2C59]">operational-readiness and performance-efficiency evaluation</strong>, <strong class="text-[#0F2C59]">functional testing</strong>, <strong class="text-[#0F2C59]">KPI measurement against defined benchmarks</strong>, and structured <strong class="text-[#0F2C59]">documentation of deviations</strong> for corrective action.
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 6 -->
+          <div class="faq-item rounded-2xl bg-white border border-slate-200 overflow-hidden transition-all">
+            <button type="button" class="faq-trigger w-full flex items-center justify-between gap-4 px-5 sm:px-6 py-4 sm:py-5 text-left" aria-expanded="false">
+              <span class="font-display text-sm sm:text-base font-bold text-[#0F2C59]">
+                Can we request a custom spec sheet or sizing review for our plant?
+              </span>
+              <i data-lucide="chevron-down" class="faq-chevron w-5 h-5 text-[#00A8CC] shrink-0"></i>
+            </button>
+            <div class="faq-content">
+              <div class="faq-inner">
+                <div class="faq-body px-5 sm:px-6 pb-5 text-sm text-[#4A5568] leading-relaxed">
+                  Yes. Open any product card's <strong class="text-[#0F2C59]">Full Specs</strong> modal and click <strong class="text-[#0F2C59]">Request Spec Sheet</strong>, or contact us directly at <a href="mailto:sjengineering23526@gmail.com" class="font-semibold text-[#0089A7] hover:underline">sjengineering23526@gmail.com</a>. Our engineers and draughtsmen will review your URS and utility conditions.
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <p class="mt-8 text-center text-xs text-slate-500 leading-relaxed flex items-center justify-center gap-2">
+          <i data-lucide="info" class="w-4 h-4 text-[#00A8CC] shrink-0"></i>
+          <span>Product configurations, capacities, automation features and documentation are subject to project specifications and confirmation during technical discussions.</span>
+        </p>
+
       </div>
     </section>
 
@@ -1237,6 +1534,30 @@
       </div>
     </div>
   </div>
+
+  <!-- =====================================================================
+       FLOATING QUICK-ACTION BUTTONS (Back to Top + Mobile Get a Quote)
+  ====================================================================== -->
+  <button
+    type="button"
+    id="mobile-quote-fab"
+    data-open-quote
+    class="fab-control no-print sm:hidden fixed bottom-5 left-4 z-30 inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-[#00A8CC] hover:bg-[#0089A7] text-white text-xs font-bold shadow-[0_12px_28px_-8px_rgba(0,168,204,0.8)] border border-white/25"
+    aria-label="Open quick quote form"
+  >
+    <i data-lucide="send" class="w-3.5 h-3.5"></i>
+    Get a Quote
+  </button>
+
+  <button
+    type="button"
+    id="back-to-top"
+    class="fab-control no-print fixed bottom-5 right-4 sm:right-6 z-30 w-11 h-11 rounded-full bg-[#0F2C59] hover:bg-[#00A8CC] text-white flex items-center justify-center shadow-[0_12px_28px_-8px_rgba(15,44,89,0.55)] border border-white/15"
+    aria-label="Back to top"
+    title="Back to top"
+  >
+    <i data-lucide="arrow-up" class="w-5 h-5"></i>
+  </button>
 
   <!-- Scripts -->
   <script src="./js/products.js"></script>

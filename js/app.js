@@ -197,6 +197,20 @@
     const product = products.find((p) => p.id === productId);
     if (!product || !productModal || !productModalContent) return;
 
+    const highlightCards = (product.highlightSpecs || [])
+      .map(
+        (item) => `
+        <div class="rounded-xl bg-[#F4F6F9] border border-slate-200/90 p-3.5">
+          <p class="font-mono-tech text-[10px] font-semibold uppercase tracking-wider text-[#0089A7] mb-1">${escapeHtml(
+            item.label
+          )}</p>
+          <p class="font-display text-xs sm:text-sm font-bold text-[#0F2C59] leading-snug">${escapeHtml(
+            item.value
+          )}</p>
+        </div>`
+      )
+      .join('');
+
     const specsRows = product.specs
       .map(
         (row, i) => `
@@ -308,6 +322,21 @@
           </div>
         </div>
 
+        <!-- At-a-Glance Technical Highlights -->
+        ${
+          highlightCards
+            ? `<div>
+                <h4 class="font-display text-sm font-bold text-[#0F2C59] uppercase tracking-wider mb-3 flex items-center gap-2">
+                  <i data-lucide="gauge" class="w-4 h-4 text-[#00A8CC]"></i>
+                  Quick Technical Overview
+                </h4>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+                  ${highlightCards}
+                </div>
+              </div>`
+            : ''
+        }
+
         <!-- Process Flow -->
         <div>
           <h4 class="font-display text-sm font-bold text-[#0F2C59] uppercase tracking-wider mb-3 flex items-center gap-2">
@@ -343,15 +372,19 @@
       </div>
 
       <!-- Modal Footer CTA -->
-      <div class="sticky bottom-0 z-10 flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3 px-6 py-4 bg-[#F4F6F9] border-t border-slate-200">
-        <span class="text-xs text-slate-500">Need custom capacity or P&amp;ID guidance? Talk directly with our engineering team.</span>
-        <div class="flex items-center gap-2.5">
-          <button type="button" data-close-modal="product-modal" class="px-4 py-2.5 rounded-lg border border-slate-300 bg-white text-sm font-semibold text-[#0F2C59] hover:bg-slate-50 transition-colors">
+      <div class="sticky bottom-0 z-10 flex flex-col md:flex-row items-stretch md:items-center justify-between gap-3 px-6 py-4 bg-[#F4F6F9] border-t border-slate-200">
+        <span class="text-xs text-slate-500">Need custom capacity or P&amp;ID guidance?</span>
+        <div class="flex flex-wrap md:flex-nowrap items-center gap-2 shrink-0">
+          <button type="button" data-close-modal="product-modal" class="px-3.5 py-2.5 rounded-lg border border-slate-300 bg-white text-sm font-semibold text-[#0F2C59] hover:bg-slate-50 transition-colors whitespace-nowrap shrink-0">
             Close
           </button>
-          <button type="button" data-inquire-product="${escapeHtml(product.inquiryValue)}" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-lg bg-[#00A8CC] hover:bg-[#0089A7] text-white text-sm font-semibold shadow-sm transition-colors">
-            Send Product Inquiry
-            <i data-lucide="send" class="w-4 h-4"></i>
+          <button type="button" data-inquire-product="${escapeHtml(product.inquiryValue)}" data-inquire-mode="spec" class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-lg border border-[#0F2C59] bg-white hover:bg-[#0F2C59] text-[#0F2C59] hover:text-white text-sm font-semibold transition-colors whitespace-nowrap shrink-0">
+            <i data-lucide="file-down" class="w-4 h-4 shrink-0"></i>
+            Request Spec Sheet
+          </button>
+          <button type="button" data-inquire-product="${escapeHtml(product.inquiryValue)}" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg bg-[#00A8CC] hover:bg-[#0089A7] text-white text-sm font-semibold shadow-sm transition-colors whitespace-nowrap shrink-0">
+            Send Inquiry
+            <i data-lucide="send" class="w-4 h-4 shrink-0"></i>
           </button>
         </div>
       </div>`;
@@ -387,7 +420,7 @@
   /* ------------------------------------------------------------------------
      Route User to Contact Form with Product Pre-Selected
   ------------------------------------------------------------------------ */
-  function navigateToInquiry(productValue) {
+  function navigateToInquiry(productValue, mode) {
     closeAllModals();
 
     const contactSection = document.getElementById('contact');
@@ -409,12 +442,16 @@
       selectEl.classList.remove('has-error');
     }
 
-    if (messageEl && productValue && messageEl.value.trim() === '') {
-      if (productValue === 'AMC Support') {
-        messageEl.value =
-          'We would like to enquire about Annual Maintenance Contract (AMC) plans for our process equipment.';
-      } else if (productValue !== 'General Inquiry') {
-        messageEl.value = `Please share technical specifications, indicative lead time, and a quotation for ${productValue}.`;
+    if (messageEl && productValue) {
+      if (mode === 'spec') {
+        messageEl.value = `Please share the detailed technical specification sheet (capacities, design standards, PLC automation & qualification docs) for ${productValue}.`;
+      } else if (messageEl.value.trim() === '') {
+        if (productValue === 'AMC Support') {
+          messageEl.value =
+            'We would like to enquire about Annual Maintenance Contract (AMC) plans for our process equipment.';
+        } else if (productValue !== 'General Inquiry') {
+          messageEl.value = `Please share technical specifications, indicative lead time, and a quotation for ${productValue}.`;
+        }
       }
     }
 
@@ -716,10 +753,13 @@
   }
 
   /* ------------------------------------------------------------------------
-     Sticky Header Scroll State & Active Section Spy
+     Sticky Header Scroll State, Progress Bar, FABs & Active Section Spy
   ------------------------------------------------------------------------ */
   function initHeaderAndScrollSpy() {
     const header = document.getElementById('site-header');
+    const progressBar = document.getElementById('scroll-progress');
+    const backToTop = document.getElementById('back-to-top');
+    const mobileQuoteFab = document.getElementById('mobile-quote-fab');
     const navLinks = document.querySelectorAll('.nav-link[data-section]');
     const sections = ['home', 'about', 'products', 'standards', 'amc', 'contact']
       .map((id) => document.getElementById(id))
@@ -727,11 +767,22 @@
 
     function onScroll() {
       const scrollY = window.scrollY;
-      if (header) {
-        header.classList.toggle('scrolled', scrollY > 18);
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const progress = docHeight > 0 ? Math.min(Math.max(scrollY / docHeight, 0), 1) : 0;
+
+      if (progressBar) {
+        progressBar.style.transform = `scaleX(${progress})`;
       }
 
-      const probeY = scrollY + 140;
+      if (header) {
+        header.classList.toggle('scrolled', scrollY > 40);
+      }
+
+      const showFabs = scrollY > 420;
+      if (backToTop) backToTop.classList.toggle('visible', showFabs);
+      if (mobileQuoteFab) mobileQuoteFab.classList.toggle('visible', showFabs);
+
+      const probeY = scrollY + 150;
       let currentId = 'home';
       sections.forEach((sec) => {
         if (probeY >= sec.offsetTop) {
@@ -744,8 +795,117 @@
       });
     }
 
+    if (backToTop) {
+      backToTop.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+    }
+
     window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll, { passive: true });
     onScroll();
+  }
+
+  /* ------------------------------------------------------------------------
+     Animated Count-Up Stats Strip
+  ------------------------------------------------------------------------ */
+  function initStatCounters() {
+    const strip = document.getElementById('stats-strip');
+    if (!strip) return;
+
+    const counters = strip.querySelectorAll('[data-count-to]');
+    if (!counters.length) return;
+
+    const prefersReduced =
+      window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    function formatNum(val) {
+      return Math.round(val).toLocaleString('en-US');
+    }
+
+    function animateCounter(el) {
+      const target = Number(el.getAttribute('data-count-to') || '0');
+      const prefix = el.getAttribute('data-count-prefix') || '';
+      const suffix = el.getAttribute('data-count-suffix') || '';
+
+      if (prefersReduced) {
+        el.textContent = `${prefix}${formatNum(target)}${suffix}`;
+        return;
+      }
+
+      const duration = 1250;
+      const startTime = performance.now();
+
+      function tick(now) {
+        const elapsed = now - startTime;
+        const t = Math.min(elapsed / duration, 1);
+        const eased = 1 - Math.pow(1 - t, 3); // Ease-out cubic
+        const current = target * eased;
+        el.textContent = `${prefix}${formatNum(current)}${suffix}`;
+        if (t < 1) {
+          requestAnimationFrame(tick);
+        } else {
+          el.textContent = `${prefix}${formatNum(target)}${suffix}`;
+        }
+      }
+
+      requestAnimationFrame(tick);
+    }
+
+    let triggered = false;
+    function triggerAll() {
+      if (triggered) return;
+      triggered = true;
+      counters.forEach((el) => animateCounter(el));
+    }
+
+    if (!('IntersectionObserver' in window)) {
+      triggerAll();
+      return;
+    }
+
+    const observer = new IntersectionObserver(
+      (entries, obs) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            triggerAll();
+            obs.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.25 }
+    );
+
+    observer.observe(strip);
+  }
+
+  /* ------------------------------------------------------------------------
+     Accessible FAQ Accordion
+  ------------------------------------------------------------------------ */
+  function initFaqAccordion() {
+    const items = document.querySelectorAll('.faq-item');
+    if (!items.length) return;
+
+    items.forEach((item) => {
+      const btn = item.querySelector('.faq-trigger');
+      if (!btn) return;
+
+      btn.addEventListener('click', () => {
+        const isOpen = item.classList.contains('open');
+
+        // Close sibling FAQs for crisp scanning
+        items.forEach((other) => {
+          if (other !== item) {
+            other.classList.remove('open');
+            const otherBtn = other.querySelector('.faq-trigger');
+            if (otherBtn) otherBtn.setAttribute('aria-expanded', 'false');
+          }
+        });
+
+        item.classList.toggle('open', !isOpen);
+        btn.setAttribute('aria-expanded', String(!isOpen));
+      });
+    });
   }
 
   /* ------------------------------------------------------------------------
@@ -777,10 +937,10 @@
   }
 
   /* ------------------------------------------------------------------------
-     Scroll Reveal Animations
+     Scroll Reveal Animations (Hardware-accelerated)
   ------------------------------------------------------------------------ */
   function initRevealObserver() {
-    const items = document.querySelectorAll('.reveal');
+    const items = document.querySelectorAll('.reveal, .reveal-left, .reveal-right');
     if (!('IntersectionObserver' in window) || items.length === 0) {
       items.forEach((el) => el.classList.add('is-visible'));
       return;
@@ -795,7 +955,7 @@
           }
         });
       },
-      { threshold: 0.12, rootMargin: '0px 0px -32px 0px' }
+      { threshold: 0.1, rootMargin: '0px 0px -28px 0px' }
     );
 
     items.forEach((el) => observer.observe(el));
@@ -816,7 +976,10 @@
 
       const inquireBtn = e.target.closest('[data-inquire-product]');
       if (inquireBtn) {
-        navigateToInquiry(inquireBtn.getAttribute('data-inquire-product'));
+        navigateToInquiry(
+          inquireBtn.getAttribute('data-inquire-product'),
+          inquireBtn.getAttribute('data-inquire-mode')
+        );
         return;
       }
 
@@ -875,6 +1038,8 @@
     attachInquiryForm('quote');
     initCopyButtons();
     initHeaderAndScrollSpy();
+    initStatCounters();
+    initFaqAccordion();
     initMobileMenu();
     initRevealObserver();
     refreshIcons();
