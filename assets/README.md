@@ -4,6 +4,8 @@ All asset paths use relative URLs (`./assets/...`) so the site deploys cleanly o
 
 | Filename | Where It Appears | Recommended Aspect Ratio |
 | :--- | :--- | :--- |
+| `sj-logo-mark.png` | Official SJ Engineering octagon logo mark (Header, Footer & Favicon) | 1:1 square |
+| `sj-logo.png` | Full original SJ Engineering logo lockup with wordmark | 1:1 square |
 | `hero-factory.jpg` | Full-bleed Hero section background photo with dark navy gradient overlay | 16:9 landscape |
 | `facility-vasai.jpg` | About Us (`01 / COMPANY`) interior fabrication showcase | 16:9 / 4:3 landscape |
 | `mcdp-wfi.jpg` | Multi Column Distillation Plant (MCDP) card & modal | 4:3 |
