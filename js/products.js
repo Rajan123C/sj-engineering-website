@@ -260,7 +260,7 @@ window.SJ_PRODUCTS = [
       { label: 'Automation Compliance', value: 'PLC • 21 CFR Part 11' },
       { label: 'Qualification Docs', value: 'DQ, IQ, OQ & FAT' }
     ],
-    image: './assets/pou-wfi-cooler.jpg',
+    image: './assets/pou-wfi-cooler-v2.jpg',
     imageAlt: 'Stainless steel Point-of-Use (POU) WFI Cooler unit installed inside a sterile pharmaceutical cleanroom',
     icon: 'thermometer-snowflake',
     summary:
