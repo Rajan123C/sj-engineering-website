@@ -85,7 +85,7 @@
 
         return `
         <article class="product-card reveal is-visible ${delayClass} group bg-white rounded-2xl border border-slate-200/90 overflow-hidden flex flex-col h-full shadow-[0_6px_24px_-16px_rgba(15,44,89,0.2)]">
-          <!-- Equipment Image Slot (Easy swap via website/assets/*.png) -->
+          <!-- Equipment Image Slot (100% clean & unobstructed — easy swap via website/assets/*.jpg) -->
           <div class="relative aspect-[4/3] bg-gradient-to-br from-[#F8FAFC] via-[#F1F5F9] to-[#E8EFF6] border-b border-slate-200/70 overflow-hidden cursor-pointer" data-open-product="${escapeHtml(product.id)}" role="button" tabindex="0" aria-label="View full specifications for ${escapeHtml(product.title)}">
             <img
               src="${escapeHtml(product.image)}"
@@ -93,29 +93,18 @@
               loading="lazy"
               class="product-img w-full h-full object-cover"
             />
-            <!-- Subtle top overlay badges -->
-            <div class="absolute top-3.5 left-3.5 right-3.5 flex items-center justify-between gap-2 pointer-events-none">
-              <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-white/92 backdrop-blur-sm border border-slate-200/80 shadow-sm font-mono-tech text-[10px] font-semibold tracking-wider text-[#0F2C59] uppercase">
-                ${escapeHtml(product.categoryLabel)}
-              </span>
-              <span class="inline-flex items-center px-2.5 py-1 rounded-full bg-[#0F2C59]/92 backdrop-blur-sm text-white font-mono-tech text-[11px] font-semibold shadow-sm">
-                ${escapeHtml(product.capacityBadge)}
-              </span>
-            </div>
-            <!-- Hover cue -->
-            <div class="absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-[#091C3A]/55 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-end p-3.5 pointer-events-none">
-              <span class="inline-flex items-center gap-1.5 text-xs font-semibold text-white">
-                <i data-lucide="maximize-2" class="w-3.5 h-3.5"></i>
-                Inspect Specs
-              </span>
-            </div>
           </div>
 
           <!-- Card Content -->
           <div class="p-6 flex flex-col flex-1">
-            <p class="font-mono-tech text-[11px] font-semibold tracking-wider text-[#00A8CC] uppercase mb-1.5">
-              ${escapeHtml(product.code)}
-            </p>
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
+              <span class="font-mono-tech text-[10px] font-semibold tracking-wider text-[#00A8CC] uppercase">
+                ${escapeHtml(product.code)}
+              </span>
+              <span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-[#0F2C59] text-white font-mono-tech text-[11px] font-semibold shrink-0 whitespace-nowrap">
+                ${escapeHtml(product.capacityBadge)}
+              </span>
+            </div>
             <h3 class="font-display text-xl font-bold text-[#0F2C59] leading-snug mb-2">
               <button type="button" data-open-product="${escapeHtml(product.id)}" class="text-left hover:text-[#0089A7] transition-colors">
                 ${escapeHtml(product.title)}
@@ -295,9 +284,6 @@
           <div class="md:col-span-5">
             <div class="relative rounded-xl overflow-hidden border border-slate-200 bg-[#F4F6F9] aspect-[4/3]">
               <img src="${escapeHtml(product.image)}" alt="${escapeHtml(product.imageAlt)}" class="w-full h-full object-cover" />
-              <span class="absolute bottom-3 left-3 inline-flex items-center px-3 py-1 rounded-full bg-[#0F2C59]/92 text-white font-mono-tech text-xs font-semibold shadow-sm">
-                ${escapeHtml(product.capacityBadge)}
-              </span>
             </div>
             <div class="mt-3.5 flex flex-wrap gap-1.5">
               ${standardBadges}

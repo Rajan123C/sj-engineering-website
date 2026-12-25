@@ -261,7 +261,7 @@ window.SJ_PRODUCTS = [
       { label: 'Qualification Docs', value: 'DQ, IQ, OQ & FAT' }
     ],
     image: './assets/pou-wfi-cooler.jpg',
-    imageAlt: 'Stainless steel Point-of-Use (POU) WFI Cooler cabinet with sanitary heat exchanger coil and PLC panel',
+    imageAlt: 'Stainless steel Point-of-Use (POU) WFI Cooler unit installed inside a sterile pharmaceutical cleanroom',
     icon: 'thermometer-snowflake',
     summary:
       'Installed near application points to deliver cooled high-purity water on demand for pharmaceutical and biotechnology operations.',
