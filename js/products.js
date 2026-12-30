@@ -10,7 +10,7 @@
 window.SJ_PRODUCTS = [
   {
     id: 'mcdp',
-    code: '02 / WATER FOR INJECTION',
+    code: '01 / WATER FOR INJECTION',
     category: 'water-steam',
     categoryLabel: 'Water & Pure Steam',
     title: 'Multi Column Distillation Plant (MCDP)',
@@ -57,7 +57,7 @@ window.SJ_PRODUCTS = [
   },
   {
     id: 'psg',
-    code: '03 / PURE STEAM',
+    code: '02 / PURE STEAM',
     category: 'water-steam',
     categoryLabel: 'Water & Pure Steam',
     title: 'Pure Steam Generator (PSG)',
@@ -104,7 +104,7 @@ window.SJ_PRODUCTS = [
   },
   {
     id: 'liquid-oral',
-    code: '04 / FORMULATION SYSTEMS',
+    code: '03 / FORMULATION SYSTEMS',
     category: 'formulation-sterile',
     categoryLabel: 'Formulation & Sterile',
     title: 'Liquid Oral Manufacturing Plant',
@@ -153,7 +153,7 @@ window.SJ_PRODUCTS = [
   },
   {
     id: 'sterile-vessels',
-    code: '05 / STERILE PROCESSING',
+    code: '04 / STERILE PROCESSING',
     category: 'formulation-sterile',
     categoryLabel: 'Formulation & Sterile',
     title: 'Sterile Vessels (Process Vessels & Storage Tanks)',
@@ -200,7 +200,7 @@ window.SJ_PRODUCTS = [
   },
   {
     id: 'cip-sip',
-    code: '06 / STERILE CLEANING & STERILISATION',
+    code: '05 / CLEANING & STERILISATION',
     category: 'cip-distribution',
     categoryLabel: 'CIP / SIP & Distribution',
     title: 'CIP & SIP Systems',
@@ -246,7 +246,7 @@ window.SJ_PRODUCTS = [
   },
   {
     id: 'pou-wfi',
-    code: '07 / DISTRIBUTION',
+    code: '06 / DISTRIBUTION',
     category: 'cip-distribution',
     categoryLabel: 'CIP / SIP & Distribution',
     title: 'Point-of-Use (POU) WFI Cooler',
@@ -293,7 +293,7 @@ window.SJ_PRODUCTS = [
   },
   {
     id: 'water-storage-tank',
-    code: '08 / WATER STORAGE',
+    code: '07 / WATER STORAGE',
     category: 'water-steam',
     categoryLabel: 'Water & Steam',
     title: 'Water Storage Tank (PW / WFI)',
