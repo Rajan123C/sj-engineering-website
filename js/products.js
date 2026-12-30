@@ -200,32 +200,32 @@ window.SJ_PRODUCTS = [
   },
   {
     id: 'cip-sip',
-    code: 'STERILE CLEANING & STERILISATION',
+    code: '06 / STERILE CLEANING & STERILISATION',
     category: 'cip-distribution',
     categoryLabel: 'CIP / SIP & Distribution',
     title: 'CIP & SIP Systems',
     shortTitle: 'CIP / SIP Systems',
     subtitle: 'Automated cleaning-in-place and sterilisation-in-place solutions.',
     inquiryValue: 'CIP/SIP',
-    capacityBadge: 'GAMP 5 Aligned',
+    capacityBadge: 'PLC Automated',
     highlightSpecs: [
       { label: 'Capacity Range', value: 'Sized to Vessels & Loops' },
       { label: 'Operating / Design', value: 'No-Disassembly CIP • Steam SIP' },
-      { label: 'Automation Compliance', value: 'PLC • 21 CFR Part 11 • GAMP 5' },
+      { label: 'Automation Compliance', value: 'PLC • 21 CFR Part 11' },
       { label: 'Qualification Docs', value: 'Per Project URS & Discussion' }
     ],
     image: './assets/cip-sip-system.jpg',
     imageAlt: 'Mobile stainless steel CIP and SIP skid unit with sanitary pump and PLC panel',
     icon: 'sparkles',
     summary:
-      'Cleans internal surfaces of pipes, vessels, and process equipment without disassembly and sterilises critical zones with PLC, 21 CFR Part 11, and GAMP 5 alignment.',
+      'Cleans internal surfaces of pipes, vessels, and process equipment without disassembly and sterilises critical zones with PLC and 21 CFR Part 11 alignment.',
     fullDescription:
-      'Clean-in-Place (CIP) systems clean the internal surfaces of pipes, vessels, and process equipment without requiring disassembly by circulating controlled cleaning solutions. Sterilisation-in-Place (SIP) uses steam to sanitise or sterilise internal surfaces wherever microbial control is critical. Systems feature PLC-based automation aligned with 21 CFR Part 11 and GAMP 5.',
+      'Clean-in-Place (CIP) systems clean the internal surfaces of pipes, vessels, and process equipment without requiring disassembly by circulating controlled cleaning solutions. Sterilisation-in-Place (SIP) uses steam to sanitise or sterilise internal surfaces wherever microbial control is critical. Systems feature PLC-based automation aligned with 21 CFR Part 11.',
     specs: [
       { label: 'CIP Function', value: 'Internal cleaning of pipes, vessels & equipment without disassembly' },
       { label: 'SIP Function', value: 'Steam sanitisation / sterilisation for critical microbial control' },
       { label: 'Automation', value: 'PLC-based automated sequence control' },
-      { label: 'Compliance Alignment', value: '21 CFR Part 11 & GAMP 5 aligned' },
+      { label: 'Compliance Alignment', value: '21 CFR Part 11 aligned' },
       { label: 'Integration', value: 'Pairs with sterile vessels, process lines & utility loops' },
       { label: 'Configuration', value: 'Tailored to project specifications & process duties' }
     ],
@@ -233,7 +233,7 @@ window.SJ_PRODUCTS = [
       'Circulates cleaning solutions internally with zero equipment disassembly.',
       'Uses steam sterilisation (SIP) where microbial control is critical.',
       'PLC-based automation for consistent, repeatable cycles.',
-      'Aligned with 21 CFR Part 11 and GAMP 5 guidelines.'
+      'Aligned with 21 CFR Part 11 guidelines.'
     ],
     processSteps: [
       { step: '01', label: 'Pre-Rinse', detail: 'Removes residual product from internal surfaces' },
@@ -241,12 +241,12 @@ window.SJ_PRODUCTS = [
       { step: '03', label: 'Final Rinse', detail: 'Flushes surfaces thoroughly without disassembly' },
       { step: '04', label: 'Steam SIP', detail: 'Sanitises/sterilises critical microbial zones' }
     ],
-    standards: ['21 CFR Part 11', 'GAMP 5', 'cGMP', 'ASME BPE'],
+    standards: ['21 CFR Part 11', 'cGMP', 'ASME BPE'],
     docs: ['QAP', 'FAT', 'IQ/OQ*']
   },
   {
     id: 'pou-wfi',
-    code: '06 / DISTRIBUTION',
+    code: '07 / DISTRIBUTION',
     category: 'cip-distribution',
     categoryLabel: 'CIP / SIP & Distribution',
     title: 'Point-of-Use (POU) WFI Cooler',
@@ -293,7 +293,7 @@ window.SJ_PRODUCTS = [
   },
   {
     id: 'water-storage-tank',
-    code: '07 / WATER STORAGE',
+    code: '08 / WATER STORAGE',
     category: 'water-steam',
     categoryLabel: 'Water & Steam',
     title: 'Water Storage Tank (PW / WFI)',
